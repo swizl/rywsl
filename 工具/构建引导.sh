@@ -4,7 +4,7 @@ SRC=/root/wslbuild
 OUT=/root/wslbuild/out
 mkdir -p "$OUT"
 
-INC="-I$SRC/src/linux/inc -I$SRC/src/linux/init -I$SRC/src/linux/netlinkutil -I$SRC/src/linux/plan9 -I$SRC/src/linux/mountutil -I$SRC/src/shared/inc -I$SRC/src/shared/configfile -I$SRC/gsl/include"
+INC="-I$SRC/src/linux/inc -I$SRC/src/linux/init -I$SRC/src/linux/netlinkutil -I$SRC/src/linux/plan9 -I$SRC/src/linux/mountutil -I$SRC/src/shared/inc -I$SRC/src/shared/configfile -I$SRC/src/gsl/include"
 DEFS="-DWSL_PACKAGE_VERSION=\"2.7.11.0\" -DWSL_PACKAGE_VERSION_MAJOR=2 -DWSL_PACKAGE_VERSION_MINOR=7 -DWSL_PACKAGE_VERSION_REVISION=11 -D_AMD64_=1 -D__forceinline=inline -D__declspec(x)= -Ddirent64=dirent -Dreaddir64=readdir -Dlseek64=lseek -include filesystem -include functional -include format -include atomic -include condition_variable -include mutex -Wno-changes-meaning -Wno-narrowing"
 CDEFS="-D_GNU_SOURCE -DWSL_PACKAGE_VERSION=\"2.7.11.0\" -D_AMD64_=1 -Ddirent64=dirent -Dreaddir64=readdir -Dlseek64=lseek -D__forceinline=inline -D__declspec(x)="
 

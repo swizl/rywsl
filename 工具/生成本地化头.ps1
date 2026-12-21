@@ -5,7 +5,7 @@ param( [Parameter(Mandatory=$true)] $OutFile)
 
 $ErrorActionPreference = "Stop"
 
-$resourceFolder = "$($PSScriptRoot)\..\localization\strings"
+$resourceFolder = "$($PSScriptRoot)\..\本地化\strings"
 $defaultLanguage = "en-US"
 $languages = @($defaultLanguage) + (Get-ChildItem -Path $resourceFolder | % { $_.name} | Where { $_ -Ne $defaultLanguage })
 
