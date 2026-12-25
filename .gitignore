@@ -1,0 +1,20 @@
+# WSL 镜像构建产物（大文件不入库；保留 *.sha256 与 *-manifest.txt）
+产物/*.tar
+产物/*.tar.gz
+产物/*.vhdx
+产物/*.ext4
+产物/root/
+产物/.work/
+
+# 本地 WSL 实例/导入目录
+.wsl-instances/
+*.vhdx
+
+# 构建临时
+*.log
+/tmp/
+
+# 但保留校验和与清单
+!产物/*.sha256
+!产物/*-manifest.txt
+!产物/.gitkeep

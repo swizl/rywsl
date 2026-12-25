@@ -1,0 +1,732 @@
+d . -> 
+d ./bin -> 
+d ./sbin -> 
+d ./usr -> 
+d ./usr/bin -> 
+d ./usr/sbin -> 
+d ./主 -> 
+d ./介质 -> 
+d ./可选 -> 
+d ./命令 -> 
+d ./家 -> 
+d ./库 -> 
+d ./引导 -> 
+d ./挂载 -> 
+d ./数据 -> 
+d ./数据/lib -> 
+d ./数据/lib/misc -> 
+d ./数据/log -> 
+d ./数据/mail -> 
+d ./数据/run -> 
+d ./数据/tmp -> 
+d ./暂存 -> 
+d ./服务 -> 
+d ./章程 -> 
+d ./章程/init.d -> 
+d ./管理 -> 
+d ./系统 -> 
+d ./设备 -> 
+d ./资源 -> 
+d ./资源/include -> 
+d ./资源/include/arpa -> 
+d ./资源/include/bits -> 
+d ./资源/include/net -> 
+d ./资源/include/netinet -> 
+d ./资源/include/netpacket -> 
+d ./资源/include/scsi -> 
+d ./资源/include/sys -> 
+d ./资源/lib -> 
+d ./运行 -> 
+d ./进程 -> 
+f ./bin/busybox -> 
+f ./命令/多合一 -> 
+f ./库/Scrt1.o -> 
+f ./库/crt1.o -> 
+f ./库/crti.o -> 
+f ./库/crtn.o -> 
+f ./库/ld-musl-x86_64.so.1 -> 
+f ./库/libc.a -> 
+f ./库/libc.so -> 
+f ./库/libcrypt.a -> 
+f ./库/libdl.a -> 
+f ./库/libm.a -> 
+f ./库/libpthread.a -> 
+f ./库/libresolv.a -> 
+f ./库/librt.a -> 
+f ./库/libutil.a -> 
+f ./库/libxnet.a -> 
+f ./库/rcrt1.o -> 
+f ./章程/fstab -> 
+f ./章程/group -> 
+f ./章程/hosts -> 
+f ./章程/init.d/rcS -> 
+f ./章程/inittab -> 
+f ./章程/os-release -> 
+f ./章程/passwd -> 
+f ./章程/profile -> 
+f ./章程/shells -> 
+f ./章程/wsl.conf -> 
+f ./资源/include/aio.h -> 
+f ./资源/include/alloca.h -> 
+f ./资源/include/ar.h -> 
+f ./资源/include/arpa/ftp.h -> 
+f ./资源/include/arpa/inet.h -> 
+f ./资源/include/arpa/nameser.h -> 
+f ./资源/include/arpa/nameser_compat.h -> 
+f ./资源/include/arpa/telnet.h -> 
+f ./资源/include/arpa/tftp.h -> 
+f ./资源/include/assert.h -> 
+f ./资源/include/bits/alltypes.h -> 
+f ./资源/include/bits/dirent.h -> 
+f ./资源/include/bits/errno.h -> 
+f ./资源/include/bits/fcntl.h -> 
+f ./资源/include/bits/fenv.h -> 
+f ./资源/include/bits/float.h -> 
+f ./资源/include/bits/hwcap.h -> 
+f ./资源/include/bits/io.h -> 
+f ./资源/include/bits/ioctl.h -> 
+f ./资源/include/bits/ioctl_fix.h -> 
+f ./资源/include/bits/ipc.h -> 
+f ./资源/include/bits/ipcstat.h -> 
+f ./资源/include/bits/kd.h -> 
+f ./资源/include/bits/limits.h -> 
+f ./资源/include/bits/link.h -> 
+f ./资源/include/bits/mman.h -> 
+f ./资源/include/bits/msg.h -> 
+f ./资源/include/bits/poll.h -> 
+f ./资源/include/bits/ptrace.h -> 
+f ./资源/include/bits/reg.h -> 
+f ./资源/include/bits/resource.h -> 
+f ./资源/include/bits/sem.h -> 
+f ./资源/include/bits/setjmp.h -> 
+f ./资源/include/bits/shm.h -> 
+f ./资源/include/bits/signal.h -> 
+f ./资源/include/bits/socket.h -> 
+f ./资源/include/bits/soundcard.h -> 
+f ./资源/include/bits/stat.h -> 
+f ./资源/include/bits/statfs.h -> 
+f ./资源/include/bits/stdint.h -> 
+f ./资源/include/bits/syscall.h -> 
+f ./资源/include/bits/termios.h -> 
+f ./资源/include/bits/user.h -> 
+f ./资源/include/bits/vt.h -> 
+f ./资源/include/byteswap.h -> 
+f ./资源/include/complex.h -> 
+f ./资源/include/cpio.h -> 
+f ./资源/include/crypt.h -> 
+f ./资源/include/ctype.h -> 
+f ./资源/include/dirent.h -> 
+f ./资源/include/dlfcn.h -> 
+f ./资源/include/elf.h -> 
+f ./资源/include/endian.h -> 
+f ./资源/include/err.h -> 
+f ./资源/include/errno.h -> 
+f ./资源/include/fcntl.h -> 
+f ./资源/include/features.h -> 
+f ./资源/include/fenv.h -> 
+f ./资源/include/float.h -> 
+f ./资源/include/fmtmsg.h -> 
+f ./资源/include/fnmatch.h -> 
+f ./资源/include/ftw.h -> 
+f ./资源/include/getopt.h -> 
+f ./资源/include/glob.h -> 
+f ./资源/include/grp.h -> 
+f ./资源/include/iconv.h -> 
+f ./资源/include/ifaddrs.h -> 
+f ./资源/include/inttypes.h -> 
+f ./资源/include/iso646.h -> 
+f ./资源/include/langinfo.h -> 
+f ./资源/include/lastlog.h -> 
+f ./资源/include/libgen.h -> 
+f ./资源/include/libintl.h -> 
+f ./资源/include/limits.h -> 
+f ./资源/include/link.h -> 
+f ./资源/include/locale.h -> 
+f ./资源/include/malloc.h -> 
+f ./资源/include/math.h -> 
+f ./资源/include/memory.h -> 
+f ./资源/include/mntent.h -> 
+f ./资源/include/monetary.h -> 
+f ./资源/include/mqueue.h -> 
+f ./资源/include/net/ethernet.h -> 
+f ./资源/include/net/if.h -> 
+f ./资源/include/net/if_arp.h -> 
+f ./资源/include/net/route.h -> 
+f ./资源/include/netdb.h -> 
+f ./资源/include/netinet/ether.h -> 
+f ./资源/include/netinet/icmp6.h -> 
+f ./资源/include/netinet/if_ether.h -> 
+f ./资源/include/netinet/igmp.h -> 
+f ./资源/include/netinet/in.h -> 
+f ./资源/include/netinet/in_systm.h -> 
+f ./资源/include/netinet/ip.h -> 
+f ./资源/include/netinet/ip6.h -> 
+f ./资源/include/netinet/ip_icmp.h -> 
+f ./资源/include/netinet/tcp.h -> 
+f ./资源/include/netinet/udp.h -> 
+f ./资源/include/netpacket/packet.h -> 
+f ./资源/include/nl_types.h -> 
+f ./资源/include/paths.h -> 
+f ./资源/include/poll.h -> 
+f ./资源/include/pthread.h -> 
+f ./资源/include/pty.h -> 
+f ./资源/include/pwd.h -> 
+f ./资源/include/regex.h -> 
+f ./资源/include/resolv.h -> 
+f ./资源/include/sched.h -> 
+f ./资源/include/scsi/scsi.h -> 
+f ./资源/include/scsi/scsi_ioctl.h -> 
+f ./资源/include/scsi/sg.h -> 
+f ./资源/include/search.h -> 
+f ./资源/include/semaphore.h -> 
+f ./资源/include/setjmp.h -> 
+f ./资源/include/shadow.h -> 
+f ./资源/include/signal.h -> 
+f ./资源/include/spawn.h -> 
+f ./资源/include/stdalign.h -> 
+f ./资源/include/stdarg.h -> 
+f ./资源/include/stdbool.h -> 
+f ./资源/include/stdc-predef.h -> 
+f ./资源/include/stddef.h -> 
+f ./资源/include/stdint.h -> 
+f ./资源/include/stdio.h -> 
+f ./资源/include/stdio_ext.h -> 
+f ./资源/include/stdlib.h -> 
+f ./资源/include/stdnoreturn.h -> 
+f ./资源/include/string.h -> 
+f ./资源/include/strings.h -> 
+f ./资源/include/stropts.h -> 
+f ./资源/include/sys/acct.h -> 
+f ./资源/include/sys/auxv.h -> 
+f ./资源/include/sys/cachectl.h -> 
+f ./资源/include/sys/dir.h -> 
+f ./资源/include/sys/epoll.h -> 
+f ./资源/include/sys/errno.h -> 
+f ./资源/include/sys/eventfd.h -> 
+f ./资源/include/sys/fanotify.h -> 
+f ./资源/include/sys/fcntl.h -> 
+f ./资源/include/sys/file.h -> 
+f ./资源/include/sys/fsuid.h -> 
+f ./资源/include/sys/inotify.h -> 
+f ./资源/include/sys/io.h -> 
+f ./资源/include/sys/ioctl.h -> 
+f ./资源/include/sys/ipc.h -> 
+f ./资源/include/sys/kd.h -> 
+f ./资源/include/sys/klog.h -> 
+f ./资源/include/sys/membarrier.h -> 
+f ./资源/include/sys/mman.h -> 
+f ./资源/include/sys/mount.h -> 
+f ./资源/include/sys/msg.h -> 
+f ./资源/include/sys/mtio.h -> 
+f ./资源/include/sys/param.h -> 
+f ./资源/include/sys/personality.h -> 
+f ./资源/include/sys/poll.h -> 
+f ./资源/include/sys/prctl.h -> 
+f ./资源/include/sys/procfs.h -> 
+f ./资源/include/sys/ptrace.h -> 
+f ./资源/include/sys/quota.h -> 
+f ./资源/include/sys/random.h -> 
+f ./资源/include/sys/reboot.h -> 
+f ./资源/include/sys/reg.h -> 
+f ./资源/include/sys/resource.h -> 
+f ./资源/include/sys/select.h -> 
+f ./资源/include/sys/sem.h -> 
+f ./资源/include/sys/sendfile.h -> 
+f ./资源/include/sys/shm.h -> 
+f ./资源/include/sys/signal.h -> 
+f ./资源/include/sys/signalfd.h -> 
+f ./资源/include/sys/socket.h -> 
+f ./资源/include/sys/soundcard.h -> 
+f ./资源/include/sys/stat.h -> 
+f ./资源/include/sys/statfs.h -> 
+f ./资源/include/sys/statvfs.h -> 
+f ./资源/include/sys/stropts.h -> 
+f ./资源/include/sys/swap.h -> 
+f ./资源/include/sys/syscall.h -> 
+f ./资源/include/sys/sysinfo.h -> 
+f ./资源/include/sys/syslog.h -> 
+f ./资源/include/sys/sysmacros.h -> 
+f ./资源/include/sys/termios.h -> 
+f ./资源/include/sys/time.h -> 
+f ./资源/include/sys/timeb.h -> 
+f ./资源/include/sys/timerfd.h -> 
+f ./资源/include/sys/times.h -> 
+f ./资源/include/sys/timex.h -> 
+f ./资源/include/sys/ttydefaults.h -> 
+f ./资源/include/sys/types.h -> 
+f ./资源/include/sys/ucontext.h -> 
+f ./资源/include/sys/uio.h -> 
+f ./资源/include/sys/un.h -> 
+f ./资源/include/sys/user.h -> 
+f ./资源/include/sys/utsname.h -> 
+f ./资源/include/sys/vfs.h -> 
+f ./资源/include/sys/vt.h -> 
+f ./资源/include/sys/wait.h -> 
+f ./资源/include/sys/xattr.h -> 
+f ./资源/include/syscall.h -> 
+f ./资源/include/sysexits.h -> 
+f ./资源/include/syslog.h -> 
+f ./资源/include/tar.h -> 
+f ./资源/include/termios.h -> 
+f ./资源/include/tgmath.h -> 
+f ./资源/include/threads.h -> 
+f ./资源/include/time.h -> 
+f ./资源/include/uchar.h -> 
+f ./资源/include/ucontext.h -> 
+f ./资源/include/ulimit.h -> 
+f ./资源/include/unistd.h -> 
+f ./资源/include/utime.h -> 
+f ./资源/include/utmp.h -> 
+f ./资源/include/utmpx.h -> 
+f ./资源/include/values.h -> 
+f ./资源/include/wait.h -> 
+f ./资源/include/wchar.h -> 
+f ./资源/include/wctype.h -> 
+f ./资源/include/wordexp.h -> 
+l ./bb -> busybox
+l ./bin/ash -> busybox
+l ./bin/base64 -> busybox
+l ./bin/sh -> busybox
+l ./dev -> 设备
+l ./etc -> 章程
+l ./init -> 初始
+l ./lib -> 库
+l ./proc -> 进程
+l ./sbin/ash -> ../../bin/ash
+l ./sbin/base64 -> ../../bin/base64
+l ./sbin/busybox -> ../../bin/busybox
+l ./sbin/sh -> ../../bin/sh
+l ./sys -> 系统
+l ./tmp -> 暂存
+l ./usr/bin/ash -> ../../bin/ash
+l ./usr/bin/base64 -> ../../bin/base64
+l ./usr/bin/busybox -> ../../bin/busybox
+l ./usr/bin/sh -> ../../bin/sh
+l ./usr/lib -> ../库
+l ./usr/sbin/ash -> ../../bin/ash
+l ./usr/sbin/base64 -> ../../bin/base64
+l ./usr/sbin/busybox -> ../../bin/busybox
+l ./usr/sbin/sh -> ../../bin/sh
+l ./初始 -> 命令/多合一
+l ./命令/FAT属性 -> 多合一
+l ./命令/MD5校验 -> 多合一
+l ./命令/SHA1校验 -> 多合一
+l ./命令/SHA256校验 -> 多合一
+l ./命令/SHA384校验 -> 多合一
+l ./命令/SHA3校验 -> 多合一
+l ./命令/SHA512校验 -> 多合一
+l ./命令/SSL客户端 -> 多合一
+l ./命令/SSL服务端 -> 多合一
+l ./命令/TCP服务 -> 多合一
+l ./命令/UDP服务 -> 多合一
+l ./命令/rpm转归档 -> 多合一
+l ./命令/sh -> 多合一
+l ./命令/三二模式 -> 多合一
+l ./命令/三二编码 -> 多合一
+l ./命令/上传文件 -> 多合一
+l ./命令/下载 -> 多合一
+l ./命令/下载文件 -> 多合一
+l ./命令/丢弃块 -> 多合一
+l ./命令/串口终端 -> 多合一
+l ./命令/主机名 -> 多合一
+l ./命令/主机标识 -> 多合一
+l ./命令/传I2C -> 多合一
+l ./命令/依赖模块 -> 多合一
+l ./命令/假 -> 多合一
+l ./命令/假认证 -> 多合一
+l ./命令/停机 -> 多合一
+l ./命令/免挂断 -> 多合一
+l ./命令/入命名空间 -> 多合一
+l ./命令/全终止 -> 多合一
+l ./命令/全终止五 -> 多合一
+l ./命令/八进制转储 -> 多合一
+l ./命令/六四模式 -> 多合一
+l ./命令/六四编码 -> 多合一
+l ./命令/关交换 -> 多合一
+l ./命令/关机 -> 多合一
+l ./命令/内存 -> 多合一
+l ./命令/内存快照 -> 多合一
+l ./命令/内存读写 -> 多合一
+l ./命令/内核参数 -> 多合一
+l ./命令/内核日志 -> 多合一
+l ./命令/内核日志守护 -> 多合一
+l ./命令/写NAND -> 多合一
+l ./命令/写日志 -> 多合一
+l ./命令/冻结文件系统 -> 多合一
+l ./命令/分割 -> 多合一
+l ./命令/分区 -> 多合一
+l ./命令/分流 -> 多合一
+l ./命令/分页 -> 多合一
+l ./命令/切列 -> 多合一
+l ./命令/切换根 -> 多合一
+l ./命令/切换用户 -> 多合一
+l ./命令/切终端 -> 多合一
+l ./命令/列PCI -> 多合一
+l ./命令/列SCSI -> 多合一
+l ./命令/列USB -> 多合一
+l ./命令/列块设备 -> 多合一
+l ./命令/列属性 -> 多合一
+l ./命令/列打开文件 -> 多合一
+l ./命令/列模块 -> 多合一
+l ./命令/列目录 -> 多合一
+l ./命令/初始化 -> 多合一
+l ./命令/删UBI卷 -> 多合一
+l ./命令/删壳 -> 多合一
+l ./命令/删用户 -> 多合一
+l ./命令/删目录 -> 多合一
+l ./命令/删组 -> 多合一
+l ./命令/删进程间 -> 多合一
+l ./命令/删链接 -> 多合一
+l ./命令/删除 -> 多合一
+l ./命令/刷新软驱 -> 多合一
+l ./命令/前台终端 -> 多合一
+l ./命令/功耗观察 -> 多合一
+l ./命令/加壳 -> 多合一
+l ./命令/加密密码 -> 多合一
+l ./命令/加用户 -> 多合一
+l ./命令/加组 -> 多合一
+l ./命令/加行号 -> 多合一
+l ./命令/加载字体 -> 多合一
+l ./命令/加载模块 -> 多合一
+l ./命令/加载键图 -> 多合一
+l ./命令/包deb -> 多合一
+l ./命令/包管理 -> 多合一
+l ./命令/包管理rpm -> 多合一
+l ./命令/十六进制 -> 多合一
+l ./命令/十六进制显示 -> 多合一
+l ./命令/十六进制编辑 -> 多合一
+l ./命令/十六进制转储 -> 多合一
+l ./命令/单用户登录 -> 多合一
+l ./命令/占用进程 -> 多合一
+l ./命令/卷名 -> 多合一
+l ./命令/卸UBI -> 多合一
+l ./命令/卸载 -> 多合一
+l ./命令/卸载模块 -> 多合一
+l ./命令/压缩bz2 -> 多合一
+l ./命令/压缩gz -> 多合一
+l ./命令/压缩lzma -> 多合一
+l ./命令/压缩lzop -> 多合一
+l ./命令/压缩xz -> 多合一
+l ./命令/去重 -> 多合一
+l ./命令/双左括号 -> 多合一
+l ./命令/反向显示 -> 多合一
+l ./命令/反转行 -> 多合一
+l ./命令/发邮件 -> 多合一
+l ./命令/取I2C -> 多合一
+l ./命令/取基名 -> 多合一
+l ./命令/取属性 -> 多合一
+l ./命令/取目录名 -> 多合一
+l ./命令/同步 -> 多合一
+l ./命令/同步文件 -> 多合一
+l ./命令/启停守护 -> 多合一
+l ./命令/启动图 -> 多合一
+l ./命令/启动脚本 -> 多合一
+l ./命令/命名网卡 -> 多合一
+l ./命令/唤醒 -> 多合一
+l ./命令/回放终端 -> 多合一
+l ./命令/回显 -> 多合一
+l ./命令/因数 -> 多合一
+l ./命令/固定搜索 -> 多合一
+l ./命令/在线用户 -> 多合一
+l ./命令/地址中继 -> 多合一
+l ./命令/地址客户端 -> 多合一
+l ./命令/地址客户端6 -> 多合一
+l ./命令/地址探测 -> 多合一
+l ./命令/地址服务 -> 多合一
+l ./命令/地址管理 -> 多合一
+l ./命令/地址解析 -> 多合一
+l ./命令/地址计算 -> 多合一
+l ./命令/块复制 -> 多合一
+l ./命令/块标识 -> 多合一
+l ./命令/块裁剪 -> 多合一
+l ./命令/块设备 -> 多合一
+l ./命令/域名 -> 多合一
+l ./命令/域名服务 -> 多合一
+l ./命令/域名查询 -> 多合一
+l ./命令/域名注册 -> 多合一
+l ./命令/壳 -> 多合一
+l ./命令/处理器数 -> 多合一
+l ./命令/处理器统计 -> 多合一
+l ./命令/复制 -> 多合一
+l ./命令/字段处理 -> 多合一
+l ./命令/字符转换 -> 多合一
+l ./命令/安装 -> 多合一
+l ./命令/定时唤醒 -> 多合一
+l ./命令/定时守护 -> 多合一
+l ./命令/定时表 -> 多合一
+l ./命令/密码 -> 多合一
+l ./命令/导出键图 -> 多合一
+l ./命令/射频开关 -> 多合一
+l ./命令/展开制表 -> 多合一
+l ./命令/左括号 -> 多合一
+l ./命令/差异 -> 多合一
+l ./命令/帧缓冲 -> 多合一
+l ./命令/帧缓冲动画 -> 多合一
+l ./命令/并排 -> 多合一
+l ./命令/广播 -> 多合一
+l ./命令/建DOS文件系统 -> 多合一
+l ./命令/建UBI卷 -> 多合一
+l ./命令/建ext2 -> 多合一
+l ./命令/建ext文件系统 -> 多合一
+l ./命令/建minix -> 多合一
+l ./命令/建vfat -> 多合一
+l ./命令/建临时 -> 多合一
+l ./命令/建交换 -> 多合一
+l ./命令/建密码 -> 多合一
+l ./命令/建文件 -> 多合一
+l ./命令/建目录 -> 多合一
+l ./命令/建管道 -> 多合一
+l ./命令/建节点 -> 多合一
+l ./命令/建设备 -> 多合一
+l ./命令/开交换 -> 多合一
+l ./命令/开终端 -> 多合一
+l ./命令/弹出 -> 多合一
+l ./命令/归档 -> 多合一
+l ./命令/当前目录 -> 多合一
+l ./命令/录终端 -> 多合一
+l ./命令/循环校验 -> 多合一
+l ./命令/微睡 -> 多合一
+l ./命令/性能剖析 -> 多合一
+l ./命令/我是谁 -> 多合一
+l ./命令/截断 -> 多合一
+l ./命令/所属组 -> 多合一
+l ./命令/手册 -> 多合一
+l ./命令/打包 -> 多合一
+l ./命令/打印 -> 多合一
+l ./命令/打印服务 -> 多合一
+l ./命令/打印环境 -> 多合一
+l ./命令/打印队列 -> 多合一
+l ./命令/打补丁 -> 多合一
+l ./命令/扩展搜索 -> 多合一
+l ./命令/批量执行 -> 多合一
+l ./命令/批量运行 -> 多合一
+l ./命令/找文件系统 -> 多合一
+l ./命令/折行 -> 多合一
+l ./命令/拓扑排序 -> 多合一
+l ./命令/拨号对话 -> 多合一
+l ./命令/挂SLIP -> 多合一
+l ./命令/挂UBI -> 多合一
+l ./命令/挂载 -> 多合一
+l ./命令/挂载点 -> 多合一
+l ./命令/换根 -> 多合一
+l ./命令/排序 -> 多合一
+l ./命令/探测I2C -> 多合一
+l ./命令/探测分区 -> 多合一
+l ./命令/接收文件 -> 多合一
+l ./命令/控终端 -> 多合一
+l ./命令/控进程 -> 多合一
+l ./命令/提取字符串 -> 多合一
+l ./命令/插入模块 -> 多合一
+l ./命令/搜索 -> 多合一
+l ./命令/播种随机 -> 多合一
+l ./命令/擦除 -> 多合一
+l ./命令/收制表 -> 多合一
+l ./命令/收邮件 -> 多合一
+l ./命令/改UBI卷名 -> 多合一
+l ./命令/改优先级 -> 多合一
+l ./命令/改密码 -> 多合一
+l ./命令/改属主 -> 多合一
+l ./命令/改属性 -> 多合一
+l ./命令/改权限 -> 多合一
+l ./命令/改组 -> 多合一
+l ./命令/改邮件 -> 多合一
+l ./命令/数列 -> 多合一
+l ./命令/文件事件 -> 多合一
+l ./命令/文件服务 -> 多合一
+l ./命令/文件锁 -> 多合一
+l ./命令/日历 -> 多合一
+l ./命令/日期 -> 多合一
+l ./命令/时间守护 -> 多合一
+l ./命令/时间戳 -> 多合一
+l ./命令/显示 -> 多合一
+l ./命令/显示bz2 -> 多合一
+l ./命令/显示gz -> 多合一
+l ./命令/显示lz -> 多合一
+l ./命令/显示lzop -> 多合一
+l ./命令/显示xz -> 多合一
+l ./命令/显示头 -> 多合一
+l ./命令/显示尾 -> 多合一
+l ./命令/显示配置 -> 多合一
+l ./命令/显示键 -> 多合一
+l ./命令/更多 -> 多合一
+l ./命令/更新UBI卷 -> 多合一
+l ./命令/服务命令 -> 多合一
+l ./命令/服务控制 -> 多合一
+l ./命令/服务日志 -> 多合一
+l ./命令/服务检查 -> 多合一
+l ./命令/服务目录 -> 多合一
+l ./命令/服务运行 -> 多合一
+l ./命令/架构 -> 多合一
+l ./命令/查找 -> 多合一
+l ./命令/查找命令 -> 多合一
+l ./命令/查找进程 -> 多合一
+l ./命令/树 -> 多合一
+l ./命令/校时 -> 多合一
+l ./命令/校验和 -> 多合一
+l ./命令/根设备 -> 多合一
+l ./命令/格式化软盘 -> 多合一
+l ./命令/格式化输出 -> 多合一
+l ./命令/检查minix -> 多合一
+l ./命令/检查文件系统 -> 多合一
+l ./命令/模块信息 -> 多合一
+l ./命令/比较 -> 多合一
+l ./命令/求共同 -> 多合一
+l ./命令/洗牌 -> 多合一
+l ./命令/流编辑 -> 多合一
+l ./命令/测试 -> 多合一
+l ./命令/消息开关 -> 多合一
+l ./命令/清屏 -> 多合一
+l ./命令/状态 -> 多合一
+l ./命令/环回设备 -> 多合一
+l ./命令/环境 -> 多合一
+l ./命令/环境目录 -> 多合一
+l ./命令/环境身份 -> 多合一
+l ./命令/生成UUID -> 多合一
+l ./命令/用户 -> 多合一
+l ./命令/电源事件守护 -> 多合一
+l ./命令/登录 -> 多合一
+l ./命令/登录名 -> 多合一
+l ./命令/登录终端 -> 多合一
+l ./命令/登录记录 -> 多合一
+l ./命令/监视 -> 多合一
+l ./命令/目录用量 -> 多合一
+l ./命令/看终端 -> 多合一
+l ./命令/看门狗 -> 多合一
+l ./命令/真 -> 多合一
+l ./命令/真实路径 -> 多合一
+l ./命令/睡眠 -> 多合一
+l ./命令/码表 -> 多合一
+l ./命令/硬件时钟 -> 多合一
+l ./命令/硬盘参数 -> 多合一
+l ./命令/硬链接 -> 多合一
+l ./命令/磁带 -> 多合一
+l ./命令/磁盘用量 -> 多合一
+l ./命令/禁登录 -> 多合一
+l ./命令/离命名空间 -> 多合一
+l ./命令/租约表 -> 多合一
+l ./命令/移动 -> 多合一
+l ./命令/简单文件传输 -> 多合一
+l ./命令/简单文件服务 -> 多合一
+l ./命令/简单校验 -> 多合一
+l ./命令/简壳 -> 多合一
+l ./命令/管道进度 -> 多合一
+l ./命令/系统信息 -> 多合一
+l ./命令/系统日志 -> 多合一
+l ./命令/系统监视 -> 多合一
+l ./命令/终止 -> 多合一
+l ./命令/终止进程 -> 多合一
+l ./命令/终端名 -> 多合一
+l ./命令/终端尺寸 -> 多合一
+l ./命令/终端设置 -> 多合一
+l ./命令/绑处理器 -> 多合一
+l ./命令/编码uu -> 多合一
+l ./命令/编辑器 -> 多合一
+l ./命令/网卡停 -> 多合一
+l ./命令/网卡启 -> 多合一
+l ./命令/网卡绑定 -> 多合一
+l ./命令/网卡配置 -> 多合一
+l ./命令/网服务守护 -> 多合一
+l ./命令/网桥控制 -> 多合一
+l ./命令/网线守护 -> 多合一
+l ./命令/网络 -> 多合一
+l ./命令/网络唤醒 -> 多合一
+l ./命令/网络块客户端 -> 多合一
+l ./命令/网络时间 -> 多合一
+l ./命令/网络状态 -> 多合一
+l ./命令/网络连接 -> 多合一
+l ./命令/网页服务 -> 多合一
+l ./命令/自动阵列 -> 多合一
+l ./命令/虚拟内存统计 -> 多合一
+l ./命令/虚拟网卡 -> 多合一
+l ./命令/蜂鸣 -> 多合一
+l ./命令/行编辑 -> 多合一
+l ./命令/表达式 -> 多合一
+l ./命令/规则管理 -> 多合一
+l ./命令/解压bz2 -> 多合一
+l ./命令/解压gz -> 多合一
+l ./命令/解压lzma -> 多合一
+l ./命令/解压lzop -> 多合一
+l ./命令/解压xz -> 多合一
+l ./命令/解压zip -> 多合一
+l ./命令/解析选项 -> 多合一
+l ./命令/解码uu -> 多合一
+l ./命令/计数 -> 多合一
+l ./命令/计时 -> 多合一
+l ./命令/计算器 -> 多合一
+l ./命令/设I2C -> 多合一
+l ./命令/设串口 -> 多合一
+l ./命令/设会话 -> 多合一
+l ./命令/设备事件 -> 多合一
+l ./命令/设备管理 -> 多合一
+l ./命令/设字体 -> 多合一
+l ./命令/设属性 -> 多合一
+l ./命令/设控制台 -> 多合一
+l ./命令/设日志台 -> 多合一
+l ./命令/设权限 -> 多合一
+l ./命令/设架构 -> 多合一
+l ./命令/设身份 -> 多合一
+l ./命令/设键码 -> 多合一
+l ./命令/读I2C -> 多合一
+l ./命令/读NAND -> 多合一
+l ./命令/读日志 -> 多合一
+l ./命令/读链接 -> 多合一
+l ./命令/谁在线 -> 多合一
+l ./命令/调UBI卷 -> 多合一
+l ./命令/调优先级 -> 多合一
+l ./命令/调整大小 -> 多合一
+l ./命令/调调度 -> 多合一
+l ./命令/资源监视 -> 多合一
+l ./命令/路由 -> 多合一
+l ./命令/路由管理 -> 多合一
+l ./命令/路由跟踪 -> 多合一
+l ./命令/路由跟踪6 -> 多合一
+l ./命令/身份 -> 多合一
+l ./命令/转dos -> 多合一
+l ./命令/转unix -> 多合一
+l ./命令/转移根 -> 多合一
+l ./命令/软限制 -> 多合一
+l ./命令/轻壳 -> 多合一
+l ./命令/输入输出统计 -> 多合一
+l ./命令/输入输出调度 -> 多合一
+l ./命令/运行初始化 -> 多合一
+l ./命令/运行时间 -> 多合一
+l ./命令/运行级别 -> 多合一
+l ./命令/进程 -> 多合一
+l ./命令/进程内存 -> 多合一
+l ./命令/进程号 -> 多合一
+l ./命令/进程扫描 -> 多合一
+l ./命令/进程树 -> 多合一
+l ./命令/进程目录 -> 多合一
+l ./命令/进程间 -> 多合一
+l ./命令/远程登录 -> 多合一
+l ./命令/远程登录服务 -> 多合一
+l ./命令/连通测试 -> 多合一
+l ./命令/连通测试6 -> 多合一
+l ./命令/逆波兰计算 -> 多合一
+l ./命令/造邮件 -> 多合一
+l ./命令/邮递 -> 多合一
+l ./命令/邻居表 -> 多合一
+l ./命令/释放内存盘 -> 多合一
+l ./命令/释放终端 -> 多合一
+l ./命令/重启 -> 多合一
+l ./命令/重复是 -> 多合一
+l ./命令/重置终端 -> 多合一
+l ./命令/链接 -> 多合一
+l ./命令/链路管理 -> 多合一
+l ./命令/锁终端 -> 多合一
+l ./命令/键盘模式 -> 多合一
+l ./命令/限时 -> 多合一
+l ./命令/隧道管理 -> 多合一
+l ./命令/隧道网卡 -> 多合一
+l ./命令/零配置地址 -> 多合一
+l ./命令/预分配 -> 多合一
+l ./命令/预读 -> 多合一
+l ./资源/lib/libc.a -> ../../库/libc.a
+l ./资源/lib/libcrypt.a -> ../../库/libcrypt.a
+l ./资源/lib/libdl.a -> ../../库/libdl.a
+l ./资源/lib/libm.a -> ../../库/libm.a
+l ./资源/lib/libpthread.a -> ../../库/libpthread.a
+l ./资源/lib/libresolv.a -> ../../库/libresolv.a
+l ./资源/lib/librt.a -> ../../库/librt.a
+l ./资源/lib/libutil.a -> ../../库/libutil.a
+l ./资源/lib/libxnet.a -> ../../库/libxnet.a
