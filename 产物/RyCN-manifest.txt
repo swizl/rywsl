@@ -38,8 +38,2481 @@ d ./资源/include/sys ->
 d ./资源/lib -> 
 d ./运行 -> 
 d ./进程 -> 
+f ./bb -> 
+f ./bin/[ -> 
+f ./bin/[[ -> 
+f ./bin/acpid -> 
+f ./bin/add-shell -> 
+f ./bin/addgroup -> 
+f ./bin/adduser -> 
+f ./bin/adjtimex -> 
+f ./bin/arch -> 
+f ./bin/arp -> 
+f ./bin/arping -> 
+f ./bin/ascii -> 
+f ./bin/ash -> 
+f ./bin/awk -> 
+f ./bin/base32 -> 
+f ./bin/base64 -> 
+f ./bin/basename -> 
+f ./bin/bbconfig -> 
+f ./bin/bc -> 
+f ./bin/beep -> 
+f ./bin/blkdiscard -> 
+f ./bin/blkid -> 
+f ./bin/blockdev -> 
+f ./bin/bootchartd -> 
+f ./bin/brctl -> 
+f ./bin/bunzip2 -> 
 f ./bin/busybox -> 
+f ./bin/bzcat -> 
+f ./bin/bzip2 -> 
+f ./bin/cal -> 
+f ./bin/cat -> 
+f ./bin/chat -> 
+f ./bin/chattr -> 
+f ./bin/chgrp -> 
+f ./bin/chmod -> 
+f ./bin/chown -> 
+f ./bin/chpasswd -> 
+f ./bin/chpst -> 
+f ./bin/chroot -> 
+f ./bin/chrt -> 
+f ./bin/chvt -> 
+f ./bin/cksum -> 
+f ./bin/clear -> 
+f ./bin/cmp -> 
+f ./bin/comm -> 
+f ./bin/conspy -> 
+f ./bin/cp -> 
+f ./bin/cpio -> 
+f ./bin/crc32 -> 
+f ./bin/crond -> 
+f ./bin/crontab -> 
+f ./bin/cryptpw -> 
+f ./bin/cttyhack -> 
+f ./bin/cut -> 
+f ./bin/date -> 
+f ./bin/dc -> 
+f ./bin/dd -> 
+f ./bin/deallocvt -> 
+f ./bin/delgroup -> 
+f ./bin/deluser -> 
+f ./bin/depmod -> 
+f ./bin/devmem -> 
+f ./bin/df -> 
+f ./bin/dhcprelay -> 
+f ./bin/diff -> 
+f ./bin/dirname -> 
+f ./bin/dmesg -> 
+f ./bin/dnsd -> 
+f ./bin/dnsdomainname -> 
+f ./bin/dos2unix -> 
+f ./bin/dpkg -> 
+f ./bin/dpkg-deb -> 
+f ./bin/du -> 
+f ./bin/dumpkmap -> 
+f ./bin/dumpleases -> 
+f ./bin/echo -> 
+f ./bin/ed -> 
+f ./bin/egrep -> 
+f ./bin/eject -> 
+f ./bin/env -> 
+f ./bin/envdir -> 
+f ./bin/envuidgid -> 
+f ./bin/ether-wake -> 
+f ./bin/expand -> 
+f ./bin/expr -> 
+f ./bin/factor -> 
+f ./bin/fakeidentd -> 
+f ./bin/fallocate -> 
+f ./bin/false -> 
+f ./bin/fatattr -> 
+f ./bin/fbset -> 
+f ./bin/fbsplash -> 
+f ./bin/fdflush -> 
+f ./bin/fdformat -> 
+f ./bin/fdisk -> 
+f ./bin/fgconsole -> 
+f ./bin/fgrep -> 
+f ./bin/find -> 
+f ./bin/findfs -> 
+f ./bin/flock -> 
+f ./bin/fold -> 
+f ./bin/free -> 
+f ./bin/freeramdisk -> 
+f ./bin/fsck -> 
+f ./bin/fsck.minix -> 
+f ./bin/fsfreeze -> 
+f ./bin/fstrim -> 
+f ./bin/fsync -> 
+f ./bin/ftpd -> 
+f ./bin/ftpget -> 
+f ./bin/ftpput -> 
+f ./bin/fuser -> 
+f ./bin/getfattr -> 
+f ./bin/getopt -> 
+f ./bin/getty -> 
+f ./bin/grep -> 
+f ./bin/groups -> 
+f ./bin/gunzip -> 
+f ./bin/gzip -> 
+f ./bin/halt -> 
+f ./bin/hd -> 
+f ./bin/hdparm -> 
+f ./bin/head -> 
+f ./bin/hexdump -> 
+f ./bin/hexedit -> 
+f ./bin/hostid -> 
+f ./bin/hostname -> 
+f ./bin/httpd -> 
+f ./bin/hush -> 
+f ./bin/hwclock -> 
+f ./bin/i2cdetect -> 
+f ./bin/i2cdump -> 
+f ./bin/i2cget -> 
+f ./bin/i2cset -> 
+f ./bin/i2ctransfer -> 
+f ./bin/id -> 
+f ./bin/ifconfig -> 
+f ./bin/ifdown -> 
+f ./bin/ifenslave -> 
+f ./bin/ifplugd -> 
+f ./bin/ifup -> 
+f ./bin/inetd -> 
+f ./bin/init -> 
+f ./bin/inotifyd -> 
+f ./bin/insmod -> 
+f ./bin/install -> 
+f ./bin/ionice -> 
+f ./bin/iostat -> 
+f ./bin/ip -> 
+f ./bin/ipaddr -> 
+f ./bin/ipcalc -> 
+f ./bin/ipcrm -> 
+f ./bin/ipcs -> 
+f ./bin/iplink -> 
+f ./bin/ipneigh -> 
+f ./bin/iproute -> 
+f ./bin/iprule -> 
+f ./bin/iptunnel -> 
+f ./bin/kbd_mode -> 
+f ./bin/kill -> 
+f ./bin/killall -> 
+f ./bin/killall5 -> 
+f ./bin/klogd -> 
+f ./bin/last -> 
+f ./bin/less -> 
+f ./bin/link -> 
+f ./bin/linux32 -> 
+f ./bin/linux64 -> 
+f ./bin/linuxrc -> 
+f ./bin/ln -> 
+f ./bin/loadfont -> 
+f ./bin/loadkmap -> 
+f ./bin/logger -> 
+f ./bin/login -> 
+f ./bin/logname -> 
+f ./bin/logread -> 
+f ./bin/losetup -> 
+f ./bin/lpd -> 
+f ./bin/lpq -> 
+f ./bin/lpr -> 
+f ./bin/ls -> 
+f ./bin/lsattr -> 
+f ./bin/lsblk -> 
+f ./bin/lsmod -> 
+f ./bin/lsof -> 
+f ./bin/lspci -> 
+f ./bin/lsscsi -> 
+f ./bin/lsusb -> 
+f ./bin/lzcat -> 
+f ./bin/lzma -> 
+f ./bin/lzop -> 
+f ./bin/lzopcat -> 
+f ./bin/makedevs -> 
+f ./bin/makemime -> 
+f ./bin/man -> 
+f ./bin/md5sum -> 
+f ./bin/mdev -> 
+f ./bin/mesg -> 
+f ./bin/microcom -> 
+f ./bin/mim -> 
+f ./bin/mkdir -> 
+f ./bin/mkdosfs -> 
+f ./bin/mke2fs -> 
+f ./bin/mkfifo -> 
+f ./bin/mkfs.ext2 -> 
+f ./bin/mkfs.minix -> 
+f ./bin/mkfs.vfat -> 
+f ./bin/mknod -> 
+f ./bin/mkpasswd -> 
+f ./bin/mkswap -> 
+f ./bin/mktemp -> 
+f ./bin/modinfo -> 
+f ./bin/modprobe -> 
+f ./bin/more -> 
+f ./bin/mount -> 
+f ./bin/mountpoint -> 
+f ./bin/mpstat -> 
+f ./bin/mt -> 
+f ./bin/mv -> 
+f ./bin/nameif -> 
+f ./bin/nanddump -> 
+f ./bin/nandwrite -> 
+f ./bin/nbd-client -> 
+f ./bin/nc -> 
+f ./bin/netstat -> 
+f ./bin/nice -> 
+f ./bin/nl -> 
+f ./bin/nmeter -> 
+f ./bin/nohup -> 
+f ./bin/nologin -> 
+f ./bin/nproc -> 
+f ./bin/nsenter -> 
+f ./bin/nslookup -> 
+f ./bin/ntpd -> 
+f ./bin/od -> 
+f ./bin/openvt -> 
+f ./bin/partprobe -> 
+f ./bin/passwd -> 
+f ./bin/paste -> 
+f ./bin/patch -> 
+f ./bin/pgrep -> 
+f ./bin/pidof -> 
+f ./bin/ping -> 
+f ./bin/ping6 -> 
+f ./bin/pipe_progress -> 
+f ./bin/pivot_root -> 
+f ./bin/pkill -> 
+f ./bin/pmap -> 
+f ./bin/popmaildir -> 
+f ./bin/poweroff -> 
+f ./bin/powertop -> 
+f ./bin/printenv -> 
+f ./bin/printf -> 
+f ./bin/ps -> 
+f ./bin/pscan -> 
+f ./bin/pstree -> 
+f ./bin/pwd -> 
+f ./bin/pwdx -> 
+f ./bin/raidautorun -> 
+f ./bin/rdate -> 
+f ./bin/rdev -> 
+f ./bin/readahead -> 
+f ./bin/readlink -> 
+f ./bin/readprofile -> 
+f ./bin/realpath -> 
+f ./bin/reboot -> 
+f ./bin/reformime -> 
+f ./bin/remove-shell -> 
+f ./bin/renice -> 
+f ./bin/reset -> 
+f ./bin/resize -> 
+f ./bin/resume -> 
+f ./bin/rev -> 
+f ./bin/rfkill -> 
+f ./bin/rm -> 
+f ./bin/rmdir -> 
+f ./bin/rmmod -> 
+f ./bin/route -> 
+f ./bin/rpm -> 
+f ./bin/rpm2cpio -> 
+f ./bin/rtcwake -> 
+f ./bin/run-init -> 
+f ./bin/run-parts -> 
+f ./bin/runlevel -> 
+f ./bin/runsv -> 
+f ./bin/runsvdir -> 
+f ./bin/rx -> 
+f ./bin/script -> 
+f ./bin/scriptreplay -> 
+f ./bin/sed -> 
+f ./bin/seedrng -> 
+f ./bin/sendmail -> 
+f ./bin/seq -> 
+f ./bin/setarch -> 
+f ./bin/setconsole -> 
+f ./bin/setfattr -> 
+f ./bin/setfont -> 
+f ./bin/setkeycodes -> 
+f ./bin/setlogcons -> 
+f ./bin/setpriv -> 
+f ./bin/setserial -> 
+f ./bin/setsid -> 
+f ./bin/setuidgid -> 
+f ./bin/sh -> 
+f ./bin/sha1sum -> 
+f ./bin/sha256sum -> 
+f ./bin/sha384sum -> 
+f ./bin/sha3sum -> 
+f ./bin/sha512sum -> 
+f ./bin/showkey -> 
+f ./bin/shred -> 
+f ./bin/shuf -> 
+f ./bin/slattach -> 
+f ./bin/sleep -> 
+f ./bin/smemcap -> 
+f ./bin/softlimit -> 
+f ./bin/sort -> 
+f ./bin/split -> 
+f ./bin/ssl_client -> 
+f ./bin/ssl_server -> 
+f ./bin/start-stop-daemon -> 
+f ./bin/stat -> 
+f ./bin/strings -> 
+f ./bin/stty -> 
+f ./bin/su -> 
+f ./bin/sulogin -> 
+f ./bin/sum -> 
+f ./bin/sv -> 
+f ./bin/svc -> 
+f ./bin/svlogd -> 
+f ./bin/svok -> 
+f ./bin/swapoff -> 
+f ./bin/swapon -> 
+f ./bin/switch_root -> 
+f ./bin/sync -> 
+f ./bin/sysctl -> 
+f ./bin/syslogd -> 
+f ./bin/tac -> 
+f ./bin/tail -> 
+f ./bin/tar -> 
+f ./bin/taskset -> 
+f ./bin/tcpsvd -> 
+f ./bin/tee -> 
+f ./bin/telnet -> 
+f ./bin/telnetd -> 
+f ./bin/test -> 
+f ./bin/tftp -> 
+f ./bin/tftpd -> 
+f ./bin/time -> 
+f ./bin/timeout -> 
+f ./bin/top -> 
+f ./bin/touch -> 
+f ./bin/tr -> 
+f ./bin/traceroute -> 
+f ./bin/traceroute6 -> 
+f ./bin/tree -> 
+f ./bin/true -> 
+f ./bin/truncate -> 
+f ./bin/ts -> 
+f ./bin/tsort -> 
+f ./bin/tty -> 
+f ./bin/ttysize -> 
+f ./bin/tunctl -> 
+f ./bin/ubiattach -> 
+f ./bin/ubidetach -> 
+f ./bin/ubimkvol -> 
+f ./bin/ubirename -> 
+f ./bin/ubirmvol -> 
+f ./bin/ubirsvol -> 
+f ./bin/ubiupdatevol -> 
+f ./bin/udhcpc -> 
+f ./bin/udhcpc6 -> 
+f ./bin/udhcpd -> 
+f ./bin/udpsvd -> 
+f ./bin/uevent -> 
+f ./bin/umount -> 
+f ./bin/uname -> 
+f ./bin/unexpand -> 
+f ./bin/uniq -> 
+f ./bin/unix2dos -> 
+f ./bin/unlink -> 
+f ./bin/unlzma -> 
+f ./bin/unlzop -> 
+f ./bin/unshare -> 
+f ./bin/unxz -> 
+f ./bin/unzip -> 
+f ./bin/uptime -> 
+f ./bin/users -> 
+f ./bin/usleep -> 
+f ./bin/uudecode -> 
+f ./bin/uuencode -> 
+f ./bin/uuidgen -> 
+f ./bin/vconfig -> 
+f ./bin/vi -> 
+f ./bin/vlock -> 
+f ./bin/vmstat -> 
+f ./bin/volname -> 
+f ./bin/w -> 
+f ./bin/wall -> 
+f ./bin/watch -> 
+f ./bin/watchdog -> 
+f ./bin/wc -> 
+f ./bin/wget -> 
+f ./bin/which -> 
+f ./bin/who -> 
+f ./bin/whoami -> 
+f ./bin/whois -> 
+f ./bin/xargs -> 
+f ./bin/xxd -> 
+f ./bin/xz -> 
+f ./bin/xzcat -> 
+f ./bin/yes -> 
+f ./bin/zcat -> 
+f ./bin/zcip -> 
+f ./sbin/[ -> 
+f ./sbin/[[ -> 
+f ./sbin/acpid -> 
+f ./sbin/add-shell -> 
+f ./sbin/addgroup -> 
+f ./sbin/adduser -> 
+f ./sbin/adjtimex -> 
+f ./sbin/arch -> 
+f ./sbin/arp -> 
+f ./sbin/arping -> 
+f ./sbin/ascii -> 
+f ./sbin/ash -> 
+f ./sbin/awk -> 
+f ./sbin/base32 -> 
+f ./sbin/base64 -> 
+f ./sbin/basename -> 
+f ./sbin/bbconfig -> 
+f ./sbin/bc -> 
+f ./sbin/beep -> 
+f ./sbin/blkdiscard -> 
+f ./sbin/blkid -> 
+f ./sbin/blockdev -> 
+f ./sbin/bootchartd -> 
+f ./sbin/brctl -> 
+f ./sbin/bunzip2 -> 
+f ./sbin/bzcat -> 
+f ./sbin/bzip2 -> 
+f ./sbin/cal -> 
+f ./sbin/cat -> 
+f ./sbin/chat -> 
+f ./sbin/chattr -> 
+f ./sbin/chgrp -> 
+f ./sbin/chmod -> 
+f ./sbin/chown -> 
+f ./sbin/chpasswd -> 
+f ./sbin/chpst -> 
+f ./sbin/chroot -> 
+f ./sbin/chrt -> 
+f ./sbin/chvt -> 
+f ./sbin/cksum -> 
+f ./sbin/clear -> 
+f ./sbin/cmp -> 
+f ./sbin/comm -> 
+f ./sbin/conspy -> 
+f ./sbin/cp -> 
+f ./sbin/cpio -> 
+f ./sbin/crc32 -> 
+f ./sbin/crond -> 
+f ./sbin/crontab -> 
+f ./sbin/cryptpw -> 
+f ./sbin/cttyhack -> 
+f ./sbin/cut -> 
+f ./sbin/date -> 
+f ./sbin/dc -> 
+f ./sbin/dd -> 
+f ./sbin/deallocvt -> 
+f ./sbin/delgroup -> 
+f ./sbin/deluser -> 
+f ./sbin/depmod -> 
+f ./sbin/devmem -> 
+f ./sbin/df -> 
+f ./sbin/dhcprelay -> 
+f ./sbin/diff -> 
+f ./sbin/dirname -> 
+f ./sbin/dmesg -> 
+f ./sbin/dnsd -> 
+f ./sbin/dnsdomainname -> 
+f ./sbin/dos2unix -> 
+f ./sbin/dpkg -> 
+f ./sbin/dpkg-deb -> 
+f ./sbin/du -> 
+f ./sbin/dumpkmap -> 
+f ./sbin/dumpleases -> 
+f ./sbin/echo -> 
+f ./sbin/ed -> 
+f ./sbin/egrep -> 
+f ./sbin/eject -> 
+f ./sbin/env -> 
+f ./sbin/envdir -> 
+f ./sbin/envuidgid -> 
+f ./sbin/ether-wake -> 
+f ./sbin/expand -> 
+f ./sbin/expr -> 
+f ./sbin/factor -> 
+f ./sbin/fakeidentd -> 
+f ./sbin/fallocate -> 
+f ./sbin/false -> 
+f ./sbin/fatattr -> 
+f ./sbin/fbset -> 
+f ./sbin/fbsplash -> 
+f ./sbin/fdflush -> 
+f ./sbin/fdformat -> 
+f ./sbin/fdisk -> 
+f ./sbin/fgconsole -> 
+f ./sbin/fgrep -> 
+f ./sbin/find -> 
+f ./sbin/findfs -> 
+f ./sbin/flock -> 
+f ./sbin/fold -> 
+f ./sbin/free -> 
+f ./sbin/freeramdisk -> 
+f ./sbin/fsck -> 
+f ./sbin/fsck.minix -> 
+f ./sbin/fsfreeze -> 
+f ./sbin/fstrim -> 
+f ./sbin/fsync -> 
+f ./sbin/ftpd -> 
+f ./sbin/ftpget -> 
+f ./sbin/ftpput -> 
+f ./sbin/fuser -> 
+f ./sbin/getfattr -> 
+f ./sbin/getopt -> 
+f ./sbin/getty -> 
+f ./sbin/grep -> 
+f ./sbin/groups -> 
+f ./sbin/gunzip -> 
+f ./sbin/gzip -> 
+f ./sbin/halt -> 
+f ./sbin/hd -> 
+f ./sbin/hdparm -> 
+f ./sbin/head -> 
+f ./sbin/hexdump -> 
+f ./sbin/hexedit -> 
+f ./sbin/hostid -> 
+f ./sbin/hostname -> 
+f ./sbin/httpd -> 
+f ./sbin/hush -> 
+f ./sbin/hwclock -> 
+f ./sbin/i2cdetect -> 
+f ./sbin/i2cdump -> 
+f ./sbin/i2cget -> 
+f ./sbin/i2cset -> 
+f ./sbin/i2ctransfer -> 
+f ./sbin/id -> 
+f ./sbin/ifconfig -> 
+f ./sbin/ifdown -> 
+f ./sbin/ifenslave -> 
+f ./sbin/ifplugd -> 
+f ./sbin/ifup -> 
+f ./sbin/inetd -> 
+f ./sbin/init -> 
+f ./sbin/inotifyd -> 
+f ./sbin/insmod -> 
+f ./sbin/install -> 
+f ./sbin/ionice -> 
+f ./sbin/iostat -> 
+f ./sbin/ip -> 
+f ./sbin/ipaddr -> 
+f ./sbin/ipcalc -> 
+f ./sbin/ipcrm -> 
+f ./sbin/ipcs -> 
+f ./sbin/iplink -> 
+f ./sbin/ipneigh -> 
+f ./sbin/iproute -> 
+f ./sbin/iprule -> 
+f ./sbin/iptunnel -> 
+f ./sbin/kbd_mode -> 
+f ./sbin/kill -> 
+f ./sbin/killall -> 
+f ./sbin/killall5 -> 
+f ./sbin/klogd -> 
+f ./sbin/last -> 
+f ./sbin/less -> 
+f ./sbin/link -> 
+f ./sbin/linux32 -> 
+f ./sbin/linux64 -> 
+f ./sbin/linuxrc -> 
+f ./sbin/ln -> 
+f ./sbin/loadfont -> 
+f ./sbin/loadkmap -> 
+f ./sbin/logger -> 
+f ./sbin/login -> 
+f ./sbin/logname -> 
+f ./sbin/logread -> 
+f ./sbin/losetup -> 
+f ./sbin/lpd -> 
+f ./sbin/lpq -> 
+f ./sbin/lpr -> 
+f ./sbin/ls -> 
+f ./sbin/lsattr -> 
+f ./sbin/lsblk -> 
+f ./sbin/lsmod -> 
+f ./sbin/lsof -> 
+f ./sbin/lspci -> 
+f ./sbin/lsscsi -> 
+f ./sbin/lsusb -> 
+f ./sbin/lzcat -> 
+f ./sbin/lzma -> 
+f ./sbin/lzop -> 
+f ./sbin/lzopcat -> 
+f ./sbin/makedevs -> 
+f ./sbin/makemime -> 
+f ./sbin/man -> 
+f ./sbin/md5sum -> 
+f ./sbin/mdev -> 
+f ./sbin/mesg -> 
+f ./sbin/microcom -> 
+f ./sbin/mim -> 
+f ./sbin/mkdir -> 
+f ./sbin/mkdosfs -> 
+f ./sbin/mke2fs -> 
+f ./sbin/mkfifo -> 
+f ./sbin/mkfs.ext2 -> 
+f ./sbin/mkfs.minix -> 
+f ./sbin/mkfs.vfat -> 
+f ./sbin/mknod -> 
+f ./sbin/mkpasswd -> 
+f ./sbin/mkswap -> 
+f ./sbin/mktemp -> 
+f ./sbin/modinfo -> 
+f ./sbin/modprobe -> 
+f ./sbin/more -> 
+f ./sbin/mount -> 
+f ./sbin/mountpoint -> 
+f ./sbin/mpstat -> 
+f ./sbin/mt -> 
+f ./sbin/mv -> 
+f ./sbin/nameif -> 
+f ./sbin/nanddump -> 
+f ./sbin/nandwrite -> 
+f ./sbin/nbd-client -> 
+f ./sbin/nc -> 
+f ./sbin/netstat -> 
+f ./sbin/nice -> 
+f ./sbin/nl -> 
+f ./sbin/nmeter -> 
+f ./sbin/nohup -> 
+f ./sbin/nologin -> 
+f ./sbin/nproc -> 
+f ./sbin/nsenter -> 
+f ./sbin/nslookup -> 
+f ./sbin/ntpd -> 
+f ./sbin/od -> 
+f ./sbin/openvt -> 
+f ./sbin/partprobe -> 
+f ./sbin/passwd -> 
+f ./sbin/paste -> 
+f ./sbin/patch -> 
+f ./sbin/pgrep -> 
+f ./sbin/pidof -> 
+f ./sbin/ping -> 
+f ./sbin/ping6 -> 
+f ./sbin/pipe_progress -> 
+f ./sbin/pivot_root -> 
+f ./sbin/pkill -> 
+f ./sbin/pmap -> 
+f ./sbin/popmaildir -> 
+f ./sbin/poweroff -> 
+f ./sbin/powertop -> 
+f ./sbin/printenv -> 
+f ./sbin/printf -> 
+f ./sbin/ps -> 
+f ./sbin/pscan -> 
+f ./sbin/pstree -> 
+f ./sbin/pwd -> 
+f ./sbin/pwdx -> 
+f ./sbin/raidautorun -> 
+f ./sbin/rdate -> 
+f ./sbin/rdev -> 
+f ./sbin/readahead -> 
+f ./sbin/readlink -> 
+f ./sbin/readprofile -> 
+f ./sbin/realpath -> 
+f ./sbin/reboot -> 
+f ./sbin/reformime -> 
+f ./sbin/remove-shell -> 
+f ./sbin/renice -> 
+f ./sbin/reset -> 
+f ./sbin/resize -> 
+f ./sbin/resume -> 
+f ./sbin/rev -> 
+f ./sbin/rfkill -> 
+f ./sbin/rm -> 
+f ./sbin/rmdir -> 
+f ./sbin/rmmod -> 
+f ./sbin/route -> 
+f ./sbin/rpm -> 
+f ./sbin/rpm2cpio -> 
+f ./sbin/rtcwake -> 
+f ./sbin/run-init -> 
+f ./sbin/run-parts -> 
+f ./sbin/runlevel -> 
+f ./sbin/runsv -> 
+f ./sbin/runsvdir -> 
+f ./sbin/rx -> 
+f ./sbin/script -> 
+f ./sbin/scriptreplay -> 
+f ./sbin/sed -> 
+f ./sbin/seedrng -> 
+f ./sbin/sendmail -> 
+f ./sbin/seq -> 
+f ./sbin/setarch -> 
+f ./sbin/setconsole -> 
+f ./sbin/setfattr -> 
+f ./sbin/setfont -> 
+f ./sbin/setkeycodes -> 
+f ./sbin/setlogcons -> 
+f ./sbin/setpriv -> 
+f ./sbin/setserial -> 
+f ./sbin/setsid -> 
+f ./sbin/setuidgid -> 
+f ./sbin/sh -> 
+f ./sbin/sha1sum -> 
+f ./sbin/sha256sum -> 
+f ./sbin/sha384sum -> 
+f ./sbin/sha3sum -> 
+f ./sbin/sha512sum -> 
+f ./sbin/showkey -> 
+f ./sbin/shred -> 
+f ./sbin/shuf -> 
+f ./sbin/slattach -> 
+f ./sbin/sleep -> 
+f ./sbin/smemcap -> 
+f ./sbin/softlimit -> 
+f ./sbin/sort -> 
+f ./sbin/split -> 
+f ./sbin/ssl_client -> 
+f ./sbin/ssl_server -> 
+f ./sbin/start-stop-daemon -> 
+f ./sbin/stat -> 
+f ./sbin/strings -> 
+f ./sbin/stty -> 
+f ./sbin/su -> 
+f ./sbin/sulogin -> 
+f ./sbin/sum -> 
+f ./sbin/sv -> 
+f ./sbin/svc -> 
+f ./sbin/svlogd -> 
+f ./sbin/svok -> 
+f ./sbin/swapoff -> 
+f ./sbin/swapon -> 
+f ./sbin/switch_root -> 
+f ./sbin/sync -> 
+f ./sbin/sysctl -> 
+f ./sbin/syslogd -> 
+f ./sbin/tac -> 
+f ./sbin/tail -> 
+f ./sbin/tar -> 
+f ./sbin/taskset -> 
+f ./sbin/tcpsvd -> 
+f ./sbin/tee -> 
+f ./sbin/telnet -> 
+f ./sbin/telnetd -> 
+f ./sbin/test -> 
+f ./sbin/tftp -> 
+f ./sbin/tftpd -> 
+f ./sbin/time -> 
+f ./sbin/timeout -> 
+f ./sbin/top -> 
+f ./sbin/touch -> 
+f ./sbin/tr -> 
+f ./sbin/traceroute -> 
+f ./sbin/traceroute6 -> 
+f ./sbin/tree -> 
+f ./sbin/true -> 
+f ./sbin/truncate -> 
+f ./sbin/ts -> 
+f ./sbin/tsort -> 
+f ./sbin/tty -> 
+f ./sbin/ttysize -> 
+f ./sbin/tunctl -> 
+f ./sbin/ubiattach -> 
+f ./sbin/ubidetach -> 
+f ./sbin/ubimkvol -> 
+f ./sbin/ubirename -> 
+f ./sbin/ubirmvol -> 
+f ./sbin/ubirsvol -> 
+f ./sbin/ubiupdatevol -> 
+f ./sbin/udhcpc -> 
+f ./sbin/udhcpc6 -> 
+f ./sbin/udhcpd -> 
+f ./sbin/udpsvd -> 
+f ./sbin/uevent -> 
+f ./sbin/umount -> 
+f ./sbin/uname -> 
+f ./sbin/unexpand -> 
+f ./sbin/uniq -> 
+f ./sbin/unix2dos -> 
+f ./sbin/unlink -> 
+f ./sbin/unlzma -> 
+f ./sbin/unlzop -> 
+f ./sbin/unshare -> 
+f ./sbin/unxz -> 
+f ./sbin/unzip -> 
+f ./sbin/uptime -> 
+f ./sbin/users -> 
+f ./sbin/usleep -> 
+f ./sbin/uudecode -> 
+f ./sbin/uuencode -> 
+f ./sbin/uuidgen -> 
+f ./sbin/vconfig -> 
+f ./sbin/vi -> 
+f ./sbin/vlock -> 
+f ./sbin/vmstat -> 
+f ./sbin/volname -> 
+f ./sbin/w -> 
+f ./sbin/wall -> 
+f ./sbin/watch -> 
+f ./sbin/watchdog -> 
+f ./sbin/wc -> 
+f ./sbin/wget -> 
+f ./sbin/which -> 
+f ./sbin/who -> 
+f ./sbin/whoami -> 
+f ./sbin/whois -> 
+f ./sbin/xargs -> 
+f ./sbin/xxd -> 
+f ./sbin/xz -> 
+f ./sbin/xzcat -> 
+f ./sbin/yes -> 
+f ./sbin/zcat -> 
+f ./sbin/zcip -> 
+f ./usr/bin/[ -> 
+f ./usr/bin/[[ -> 
+f ./usr/bin/acpid -> 
+f ./usr/bin/add-shell -> 
+f ./usr/bin/addgroup -> 
+f ./usr/bin/adduser -> 
+f ./usr/bin/adjtimex -> 
+f ./usr/bin/arch -> 
+f ./usr/bin/arp -> 
+f ./usr/bin/arping -> 
+f ./usr/bin/ascii -> 
+f ./usr/bin/ash -> 
+f ./usr/bin/awk -> 
+f ./usr/bin/base32 -> 
+f ./usr/bin/base64 -> 
+f ./usr/bin/basename -> 
+f ./usr/bin/bbconfig -> 
+f ./usr/bin/bc -> 
+f ./usr/bin/beep -> 
+f ./usr/bin/blkdiscard -> 
+f ./usr/bin/blkid -> 
+f ./usr/bin/blockdev -> 
+f ./usr/bin/bootchartd -> 
+f ./usr/bin/brctl -> 
+f ./usr/bin/bunzip2 -> 
+f ./usr/bin/bzcat -> 
+f ./usr/bin/bzip2 -> 
+f ./usr/bin/cal -> 
+f ./usr/bin/cat -> 
+f ./usr/bin/chat -> 
+f ./usr/bin/chattr -> 
+f ./usr/bin/chgrp -> 
+f ./usr/bin/chmod -> 
+f ./usr/bin/chown -> 
+f ./usr/bin/chpasswd -> 
+f ./usr/bin/chpst -> 
+f ./usr/bin/chroot -> 
+f ./usr/bin/chrt -> 
+f ./usr/bin/chvt -> 
+f ./usr/bin/cksum -> 
+f ./usr/bin/clear -> 
+f ./usr/bin/cmp -> 
+f ./usr/bin/comm -> 
+f ./usr/bin/conspy -> 
+f ./usr/bin/cp -> 
+f ./usr/bin/cpio -> 
+f ./usr/bin/crc32 -> 
+f ./usr/bin/crond -> 
+f ./usr/bin/crontab -> 
+f ./usr/bin/cryptpw -> 
+f ./usr/bin/cttyhack -> 
+f ./usr/bin/cut -> 
+f ./usr/bin/date -> 
+f ./usr/bin/dc -> 
+f ./usr/bin/dd -> 
+f ./usr/bin/deallocvt -> 
+f ./usr/bin/delgroup -> 
+f ./usr/bin/deluser -> 
+f ./usr/bin/depmod -> 
+f ./usr/bin/devmem -> 
+f ./usr/bin/df -> 
+f ./usr/bin/dhcprelay -> 
+f ./usr/bin/diff -> 
+f ./usr/bin/dirname -> 
+f ./usr/bin/dmesg -> 
+f ./usr/bin/dnsd -> 
+f ./usr/bin/dnsdomainname -> 
+f ./usr/bin/dos2unix -> 
+f ./usr/bin/dpkg -> 
+f ./usr/bin/dpkg-deb -> 
+f ./usr/bin/du -> 
+f ./usr/bin/dumpkmap -> 
+f ./usr/bin/dumpleases -> 
+f ./usr/bin/echo -> 
+f ./usr/bin/ed -> 
+f ./usr/bin/egrep -> 
+f ./usr/bin/eject -> 
+f ./usr/bin/env -> 
+f ./usr/bin/envdir -> 
+f ./usr/bin/envuidgid -> 
+f ./usr/bin/ether-wake -> 
+f ./usr/bin/expand -> 
+f ./usr/bin/expr -> 
+f ./usr/bin/factor -> 
+f ./usr/bin/fakeidentd -> 
+f ./usr/bin/fallocate -> 
+f ./usr/bin/false -> 
+f ./usr/bin/fatattr -> 
+f ./usr/bin/fbset -> 
+f ./usr/bin/fbsplash -> 
+f ./usr/bin/fdflush -> 
+f ./usr/bin/fdformat -> 
+f ./usr/bin/fdisk -> 
+f ./usr/bin/fgconsole -> 
+f ./usr/bin/fgrep -> 
+f ./usr/bin/find -> 
+f ./usr/bin/findfs -> 
+f ./usr/bin/flock -> 
+f ./usr/bin/fold -> 
+f ./usr/bin/free -> 
+f ./usr/bin/freeramdisk -> 
+f ./usr/bin/fsck -> 
+f ./usr/bin/fsck.minix -> 
+f ./usr/bin/fsfreeze -> 
+f ./usr/bin/fstrim -> 
+f ./usr/bin/fsync -> 
+f ./usr/bin/ftpd -> 
+f ./usr/bin/ftpget -> 
+f ./usr/bin/ftpput -> 
+f ./usr/bin/fuser -> 
+f ./usr/bin/getfattr -> 
+f ./usr/bin/getopt -> 
+f ./usr/bin/getty -> 
+f ./usr/bin/grep -> 
+f ./usr/bin/groups -> 
+f ./usr/bin/gunzip -> 
+f ./usr/bin/gzip -> 
+f ./usr/bin/halt -> 
+f ./usr/bin/hd -> 
+f ./usr/bin/hdparm -> 
+f ./usr/bin/head -> 
+f ./usr/bin/hexdump -> 
+f ./usr/bin/hexedit -> 
+f ./usr/bin/hostid -> 
+f ./usr/bin/hostname -> 
+f ./usr/bin/httpd -> 
+f ./usr/bin/hush -> 
+f ./usr/bin/hwclock -> 
+f ./usr/bin/i2cdetect -> 
+f ./usr/bin/i2cdump -> 
+f ./usr/bin/i2cget -> 
+f ./usr/bin/i2cset -> 
+f ./usr/bin/i2ctransfer -> 
+f ./usr/bin/id -> 
+f ./usr/bin/ifconfig -> 
+f ./usr/bin/ifdown -> 
+f ./usr/bin/ifenslave -> 
+f ./usr/bin/ifplugd -> 
+f ./usr/bin/ifup -> 
+f ./usr/bin/inetd -> 
+f ./usr/bin/init -> 
+f ./usr/bin/inotifyd -> 
+f ./usr/bin/insmod -> 
+f ./usr/bin/install -> 
+f ./usr/bin/ionice -> 
+f ./usr/bin/iostat -> 
+f ./usr/bin/ip -> 
+f ./usr/bin/ipaddr -> 
+f ./usr/bin/ipcalc -> 
+f ./usr/bin/ipcrm -> 
+f ./usr/bin/ipcs -> 
+f ./usr/bin/iplink -> 
+f ./usr/bin/ipneigh -> 
+f ./usr/bin/iproute -> 
+f ./usr/bin/iprule -> 
+f ./usr/bin/iptunnel -> 
+f ./usr/bin/kbd_mode -> 
+f ./usr/bin/kill -> 
+f ./usr/bin/killall -> 
+f ./usr/bin/killall5 -> 
+f ./usr/bin/klogd -> 
+f ./usr/bin/last -> 
+f ./usr/bin/less -> 
+f ./usr/bin/link -> 
+f ./usr/bin/linux32 -> 
+f ./usr/bin/linux64 -> 
+f ./usr/bin/linuxrc -> 
+f ./usr/bin/ln -> 
+f ./usr/bin/loadfont -> 
+f ./usr/bin/loadkmap -> 
+f ./usr/bin/logger -> 
+f ./usr/bin/login -> 
+f ./usr/bin/logname -> 
+f ./usr/bin/logread -> 
+f ./usr/bin/losetup -> 
+f ./usr/bin/lpd -> 
+f ./usr/bin/lpq -> 
+f ./usr/bin/lpr -> 
+f ./usr/bin/ls -> 
+f ./usr/bin/lsattr -> 
+f ./usr/bin/lsblk -> 
+f ./usr/bin/lsmod -> 
+f ./usr/bin/lsof -> 
+f ./usr/bin/lspci -> 
+f ./usr/bin/lsscsi -> 
+f ./usr/bin/lsusb -> 
+f ./usr/bin/lzcat -> 
+f ./usr/bin/lzma -> 
+f ./usr/bin/lzop -> 
+f ./usr/bin/lzopcat -> 
+f ./usr/bin/makedevs -> 
+f ./usr/bin/makemime -> 
+f ./usr/bin/man -> 
+f ./usr/bin/md5sum -> 
+f ./usr/bin/mdev -> 
+f ./usr/bin/mesg -> 
+f ./usr/bin/microcom -> 
+f ./usr/bin/mim -> 
+f ./usr/bin/mkdir -> 
+f ./usr/bin/mkdosfs -> 
+f ./usr/bin/mke2fs -> 
+f ./usr/bin/mkfifo -> 
+f ./usr/bin/mkfs.ext2 -> 
+f ./usr/bin/mkfs.minix -> 
+f ./usr/bin/mkfs.vfat -> 
+f ./usr/bin/mknod -> 
+f ./usr/bin/mkpasswd -> 
+f ./usr/bin/mkswap -> 
+f ./usr/bin/mktemp -> 
+f ./usr/bin/modinfo -> 
+f ./usr/bin/modprobe -> 
+f ./usr/bin/more -> 
+f ./usr/bin/mount -> 
+f ./usr/bin/mountpoint -> 
+f ./usr/bin/mpstat -> 
+f ./usr/bin/mt -> 
+f ./usr/bin/mv -> 
+f ./usr/bin/nameif -> 
+f ./usr/bin/nanddump -> 
+f ./usr/bin/nandwrite -> 
+f ./usr/bin/nbd-client -> 
+f ./usr/bin/nc -> 
+f ./usr/bin/netstat -> 
+f ./usr/bin/nice -> 
+f ./usr/bin/nl -> 
+f ./usr/bin/nmeter -> 
+f ./usr/bin/nohup -> 
+f ./usr/bin/nologin -> 
+f ./usr/bin/nproc -> 
+f ./usr/bin/nsenter -> 
+f ./usr/bin/nslookup -> 
+f ./usr/bin/ntpd -> 
+f ./usr/bin/od -> 
+f ./usr/bin/openvt -> 
+f ./usr/bin/partprobe -> 
+f ./usr/bin/passwd -> 
+f ./usr/bin/paste -> 
+f ./usr/bin/patch -> 
+f ./usr/bin/pgrep -> 
+f ./usr/bin/pidof -> 
+f ./usr/bin/ping -> 
+f ./usr/bin/ping6 -> 
+f ./usr/bin/pipe_progress -> 
+f ./usr/bin/pivot_root -> 
+f ./usr/bin/pkill -> 
+f ./usr/bin/pmap -> 
+f ./usr/bin/popmaildir -> 
+f ./usr/bin/poweroff -> 
+f ./usr/bin/powertop -> 
+f ./usr/bin/printenv -> 
+f ./usr/bin/printf -> 
+f ./usr/bin/ps -> 
+f ./usr/bin/pscan -> 
+f ./usr/bin/pstree -> 
+f ./usr/bin/pwd -> 
+f ./usr/bin/pwdx -> 
+f ./usr/bin/raidautorun -> 
+f ./usr/bin/rdate -> 
+f ./usr/bin/rdev -> 
+f ./usr/bin/readahead -> 
+f ./usr/bin/readlink -> 
+f ./usr/bin/readprofile -> 
+f ./usr/bin/realpath -> 
+f ./usr/bin/reboot -> 
+f ./usr/bin/reformime -> 
+f ./usr/bin/remove-shell -> 
+f ./usr/bin/renice -> 
+f ./usr/bin/reset -> 
+f ./usr/bin/resize -> 
+f ./usr/bin/resume -> 
+f ./usr/bin/rev -> 
+f ./usr/bin/rfkill -> 
+f ./usr/bin/rm -> 
+f ./usr/bin/rmdir -> 
+f ./usr/bin/rmmod -> 
+f ./usr/bin/route -> 
+f ./usr/bin/rpm -> 
+f ./usr/bin/rpm2cpio -> 
+f ./usr/bin/rtcwake -> 
+f ./usr/bin/run-init -> 
+f ./usr/bin/run-parts -> 
+f ./usr/bin/runlevel -> 
+f ./usr/bin/runsv -> 
+f ./usr/bin/runsvdir -> 
+f ./usr/bin/rx -> 
+f ./usr/bin/script -> 
+f ./usr/bin/scriptreplay -> 
+f ./usr/bin/sed -> 
+f ./usr/bin/seedrng -> 
+f ./usr/bin/sendmail -> 
+f ./usr/bin/seq -> 
+f ./usr/bin/setarch -> 
+f ./usr/bin/setconsole -> 
+f ./usr/bin/setfattr -> 
+f ./usr/bin/setfont -> 
+f ./usr/bin/setkeycodes -> 
+f ./usr/bin/setlogcons -> 
+f ./usr/bin/setpriv -> 
+f ./usr/bin/setserial -> 
+f ./usr/bin/setsid -> 
+f ./usr/bin/setuidgid -> 
+f ./usr/bin/sh -> 
+f ./usr/bin/sha1sum -> 
+f ./usr/bin/sha256sum -> 
+f ./usr/bin/sha384sum -> 
+f ./usr/bin/sha3sum -> 
+f ./usr/bin/sha512sum -> 
+f ./usr/bin/showkey -> 
+f ./usr/bin/shred -> 
+f ./usr/bin/shuf -> 
+f ./usr/bin/slattach -> 
+f ./usr/bin/sleep -> 
+f ./usr/bin/smemcap -> 
+f ./usr/bin/softlimit -> 
+f ./usr/bin/sort -> 
+f ./usr/bin/split -> 
+f ./usr/bin/ssl_client -> 
+f ./usr/bin/ssl_server -> 
+f ./usr/bin/start-stop-daemon -> 
+f ./usr/bin/stat -> 
+f ./usr/bin/strings -> 
+f ./usr/bin/stty -> 
+f ./usr/bin/su -> 
+f ./usr/bin/sulogin -> 
+f ./usr/bin/sum -> 
+f ./usr/bin/sv -> 
+f ./usr/bin/svc -> 
+f ./usr/bin/svlogd -> 
+f ./usr/bin/svok -> 
+f ./usr/bin/swapoff -> 
+f ./usr/bin/swapon -> 
+f ./usr/bin/switch_root -> 
+f ./usr/bin/sync -> 
+f ./usr/bin/sysctl -> 
+f ./usr/bin/syslogd -> 
+f ./usr/bin/tac -> 
+f ./usr/bin/tail -> 
+f ./usr/bin/tar -> 
+f ./usr/bin/taskset -> 
+f ./usr/bin/tcpsvd -> 
+f ./usr/bin/tee -> 
+f ./usr/bin/telnet -> 
+f ./usr/bin/telnetd -> 
+f ./usr/bin/test -> 
+f ./usr/bin/tftp -> 
+f ./usr/bin/tftpd -> 
+f ./usr/bin/time -> 
+f ./usr/bin/timeout -> 
+f ./usr/bin/top -> 
+f ./usr/bin/touch -> 
+f ./usr/bin/tr -> 
+f ./usr/bin/traceroute -> 
+f ./usr/bin/traceroute6 -> 
+f ./usr/bin/tree -> 
+f ./usr/bin/true -> 
+f ./usr/bin/truncate -> 
+f ./usr/bin/ts -> 
+f ./usr/bin/tsort -> 
+f ./usr/bin/tty -> 
+f ./usr/bin/ttysize -> 
+f ./usr/bin/tunctl -> 
+f ./usr/bin/ubiattach -> 
+f ./usr/bin/ubidetach -> 
+f ./usr/bin/ubimkvol -> 
+f ./usr/bin/ubirename -> 
+f ./usr/bin/ubirmvol -> 
+f ./usr/bin/ubirsvol -> 
+f ./usr/bin/ubiupdatevol -> 
+f ./usr/bin/udhcpc -> 
+f ./usr/bin/udhcpc6 -> 
+f ./usr/bin/udhcpd -> 
+f ./usr/bin/udpsvd -> 
+f ./usr/bin/uevent -> 
+f ./usr/bin/umount -> 
+f ./usr/bin/uname -> 
+f ./usr/bin/unexpand -> 
+f ./usr/bin/uniq -> 
+f ./usr/bin/unix2dos -> 
+f ./usr/bin/unlink -> 
+f ./usr/bin/unlzma -> 
+f ./usr/bin/unlzop -> 
+f ./usr/bin/unshare -> 
+f ./usr/bin/unxz -> 
+f ./usr/bin/unzip -> 
+f ./usr/bin/uptime -> 
+f ./usr/bin/users -> 
+f ./usr/bin/usleep -> 
+f ./usr/bin/uudecode -> 
+f ./usr/bin/uuencode -> 
+f ./usr/bin/uuidgen -> 
+f ./usr/bin/vconfig -> 
+f ./usr/bin/vi -> 
+f ./usr/bin/vlock -> 
+f ./usr/bin/vmstat -> 
+f ./usr/bin/volname -> 
+f ./usr/bin/w -> 
+f ./usr/bin/wall -> 
+f ./usr/bin/watch -> 
+f ./usr/bin/watchdog -> 
+f ./usr/bin/wc -> 
+f ./usr/bin/wget -> 
+f ./usr/bin/which -> 
+f ./usr/bin/who -> 
+f ./usr/bin/whoami -> 
+f ./usr/bin/whois -> 
+f ./usr/bin/xargs -> 
+f ./usr/bin/xxd -> 
+f ./usr/bin/xz -> 
+f ./usr/bin/xzcat -> 
+f ./usr/bin/yes -> 
+f ./usr/bin/zcat -> 
+f ./usr/bin/zcip -> 
+f ./usr/sbin/[ -> 
+f ./usr/sbin/[[ -> 
+f ./usr/sbin/acpid -> 
+f ./usr/sbin/add-shell -> 
+f ./usr/sbin/addgroup -> 
+f ./usr/sbin/adduser -> 
+f ./usr/sbin/adjtimex -> 
+f ./usr/sbin/arch -> 
+f ./usr/sbin/arp -> 
+f ./usr/sbin/arping -> 
+f ./usr/sbin/ascii -> 
+f ./usr/sbin/ash -> 
+f ./usr/sbin/awk -> 
+f ./usr/sbin/base32 -> 
+f ./usr/sbin/base64 -> 
+f ./usr/sbin/basename -> 
+f ./usr/sbin/bbconfig -> 
+f ./usr/sbin/bc -> 
+f ./usr/sbin/beep -> 
+f ./usr/sbin/blkdiscard -> 
+f ./usr/sbin/blkid -> 
+f ./usr/sbin/blockdev -> 
+f ./usr/sbin/bootchartd -> 
+f ./usr/sbin/brctl -> 
+f ./usr/sbin/bunzip2 -> 
+f ./usr/sbin/bzcat -> 
+f ./usr/sbin/bzip2 -> 
+f ./usr/sbin/cal -> 
+f ./usr/sbin/cat -> 
+f ./usr/sbin/chat -> 
+f ./usr/sbin/chattr -> 
+f ./usr/sbin/chgrp -> 
+f ./usr/sbin/chmod -> 
+f ./usr/sbin/chown -> 
+f ./usr/sbin/chpasswd -> 
+f ./usr/sbin/chpst -> 
+f ./usr/sbin/chroot -> 
+f ./usr/sbin/chrt -> 
+f ./usr/sbin/chvt -> 
+f ./usr/sbin/cksum -> 
+f ./usr/sbin/clear -> 
+f ./usr/sbin/cmp -> 
+f ./usr/sbin/comm -> 
+f ./usr/sbin/conspy -> 
+f ./usr/sbin/cp -> 
+f ./usr/sbin/cpio -> 
+f ./usr/sbin/crc32 -> 
+f ./usr/sbin/crond -> 
+f ./usr/sbin/crontab -> 
+f ./usr/sbin/cryptpw -> 
+f ./usr/sbin/cttyhack -> 
+f ./usr/sbin/cut -> 
+f ./usr/sbin/date -> 
+f ./usr/sbin/dc -> 
+f ./usr/sbin/dd -> 
+f ./usr/sbin/deallocvt -> 
+f ./usr/sbin/delgroup -> 
+f ./usr/sbin/deluser -> 
+f ./usr/sbin/depmod -> 
+f ./usr/sbin/devmem -> 
+f ./usr/sbin/df -> 
+f ./usr/sbin/dhcprelay -> 
+f ./usr/sbin/diff -> 
+f ./usr/sbin/dirname -> 
+f ./usr/sbin/dmesg -> 
+f ./usr/sbin/dnsd -> 
+f ./usr/sbin/dnsdomainname -> 
+f ./usr/sbin/dos2unix -> 
+f ./usr/sbin/dpkg -> 
+f ./usr/sbin/dpkg-deb -> 
+f ./usr/sbin/du -> 
+f ./usr/sbin/dumpkmap -> 
+f ./usr/sbin/dumpleases -> 
+f ./usr/sbin/echo -> 
+f ./usr/sbin/ed -> 
+f ./usr/sbin/egrep -> 
+f ./usr/sbin/eject -> 
+f ./usr/sbin/env -> 
+f ./usr/sbin/envdir -> 
+f ./usr/sbin/envuidgid -> 
+f ./usr/sbin/ether-wake -> 
+f ./usr/sbin/expand -> 
+f ./usr/sbin/expr -> 
+f ./usr/sbin/factor -> 
+f ./usr/sbin/fakeidentd -> 
+f ./usr/sbin/fallocate -> 
+f ./usr/sbin/false -> 
+f ./usr/sbin/fatattr -> 
+f ./usr/sbin/fbset -> 
+f ./usr/sbin/fbsplash -> 
+f ./usr/sbin/fdflush -> 
+f ./usr/sbin/fdformat -> 
+f ./usr/sbin/fdisk -> 
+f ./usr/sbin/fgconsole -> 
+f ./usr/sbin/fgrep -> 
+f ./usr/sbin/find -> 
+f ./usr/sbin/findfs -> 
+f ./usr/sbin/flock -> 
+f ./usr/sbin/fold -> 
+f ./usr/sbin/free -> 
+f ./usr/sbin/freeramdisk -> 
+f ./usr/sbin/fsck -> 
+f ./usr/sbin/fsck.minix -> 
+f ./usr/sbin/fsfreeze -> 
+f ./usr/sbin/fstrim -> 
+f ./usr/sbin/fsync -> 
+f ./usr/sbin/ftpd -> 
+f ./usr/sbin/ftpget -> 
+f ./usr/sbin/ftpput -> 
+f ./usr/sbin/fuser -> 
+f ./usr/sbin/getfattr -> 
+f ./usr/sbin/getopt -> 
+f ./usr/sbin/getty -> 
+f ./usr/sbin/grep -> 
+f ./usr/sbin/groups -> 
+f ./usr/sbin/gunzip -> 
+f ./usr/sbin/gzip -> 
+f ./usr/sbin/halt -> 
+f ./usr/sbin/hd -> 
+f ./usr/sbin/hdparm -> 
+f ./usr/sbin/head -> 
+f ./usr/sbin/hexdump -> 
+f ./usr/sbin/hexedit -> 
+f ./usr/sbin/hostid -> 
+f ./usr/sbin/hostname -> 
+f ./usr/sbin/httpd -> 
+f ./usr/sbin/hush -> 
+f ./usr/sbin/hwclock -> 
+f ./usr/sbin/i2cdetect -> 
+f ./usr/sbin/i2cdump -> 
+f ./usr/sbin/i2cget -> 
+f ./usr/sbin/i2cset -> 
+f ./usr/sbin/i2ctransfer -> 
+f ./usr/sbin/id -> 
+f ./usr/sbin/ifconfig -> 
+f ./usr/sbin/ifdown -> 
+f ./usr/sbin/ifenslave -> 
+f ./usr/sbin/ifplugd -> 
+f ./usr/sbin/ifup -> 
+f ./usr/sbin/inetd -> 
+f ./usr/sbin/init -> 
+f ./usr/sbin/inotifyd -> 
+f ./usr/sbin/insmod -> 
+f ./usr/sbin/install -> 
+f ./usr/sbin/ionice -> 
+f ./usr/sbin/iostat -> 
+f ./usr/sbin/ip -> 
+f ./usr/sbin/ipaddr -> 
+f ./usr/sbin/ipcalc -> 
+f ./usr/sbin/ipcrm -> 
+f ./usr/sbin/ipcs -> 
+f ./usr/sbin/iplink -> 
+f ./usr/sbin/ipneigh -> 
+f ./usr/sbin/iproute -> 
+f ./usr/sbin/iprule -> 
+f ./usr/sbin/iptunnel -> 
+f ./usr/sbin/kbd_mode -> 
+f ./usr/sbin/kill -> 
+f ./usr/sbin/killall -> 
+f ./usr/sbin/killall5 -> 
+f ./usr/sbin/klogd -> 
+f ./usr/sbin/last -> 
+f ./usr/sbin/less -> 
+f ./usr/sbin/link -> 
+f ./usr/sbin/linux32 -> 
+f ./usr/sbin/linux64 -> 
+f ./usr/sbin/linuxrc -> 
+f ./usr/sbin/ln -> 
+f ./usr/sbin/loadfont -> 
+f ./usr/sbin/loadkmap -> 
+f ./usr/sbin/logger -> 
+f ./usr/sbin/login -> 
+f ./usr/sbin/logname -> 
+f ./usr/sbin/logread -> 
+f ./usr/sbin/losetup -> 
+f ./usr/sbin/lpd -> 
+f ./usr/sbin/lpq -> 
+f ./usr/sbin/lpr -> 
+f ./usr/sbin/ls -> 
+f ./usr/sbin/lsattr -> 
+f ./usr/sbin/lsblk -> 
+f ./usr/sbin/lsmod -> 
+f ./usr/sbin/lsof -> 
+f ./usr/sbin/lspci -> 
+f ./usr/sbin/lsscsi -> 
+f ./usr/sbin/lsusb -> 
+f ./usr/sbin/lzcat -> 
+f ./usr/sbin/lzma -> 
+f ./usr/sbin/lzop -> 
+f ./usr/sbin/lzopcat -> 
+f ./usr/sbin/makedevs -> 
+f ./usr/sbin/makemime -> 
+f ./usr/sbin/man -> 
+f ./usr/sbin/md5sum -> 
+f ./usr/sbin/mdev -> 
+f ./usr/sbin/mesg -> 
+f ./usr/sbin/microcom -> 
+f ./usr/sbin/mim -> 
+f ./usr/sbin/mkdir -> 
+f ./usr/sbin/mkdosfs -> 
+f ./usr/sbin/mke2fs -> 
+f ./usr/sbin/mkfifo -> 
+f ./usr/sbin/mkfs.ext2 -> 
+f ./usr/sbin/mkfs.minix -> 
+f ./usr/sbin/mkfs.vfat -> 
+f ./usr/sbin/mknod -> 
+f ./usr/sbin/mkpasswd -> 
+f ./usr/sbin/mkswap -> 
+f ./usr/sbin/mktemp -> 
+f ./usr/sbin/modinfo -> 
+f ./usr/sbin/modprobe -> 
+f ./usr/sbin/more -> 
+f ./usr/sbin/mount -> 
+f ./usr/sbin/mountpoint -> 
+f ./usr/sbin/mpstat -> 
+f ./usr/sbin/mt -> 
+f ./usr/sbin/mv -> 
+f ./usr/sbin/nameif -> 
+f ./usr/sbin/nanddump -> 
+f ./usr/sbin/nandwrite -> 
+f ./usr/sbin/nbd-client -> 
+f ./usr/sbin/nc -> 
+f ./usr/sbin/netstat -> 
+f ./usr/sbin/nice -> 
+f ./usr/sbin/nl -> 
+f ./usr/sbin/nmeter -> 
+f ./usr/sbin/nohup -> 
+f ./usr/sbin/nologin -> 
+f ./usr/sbin/nproc -> 
+f ./usr/sbin/nsenter -> 
+f ./usr/sbin/nslookup -> 
+f ./usr/sbin/ntpd -> 
+f ./usr/sbin/od -> 
+f ./usr/sbin/openvt -> 
+f ./usr/sbin/partprobe -> 
+f ./usr/sbin/passwd -> 
+f ./usr/sbin/paste -> 
+f ./usr/sbin/patch -> 
+f ./usr/sbin/pgrep -> 
+f ./usr/sbin/pidof -> 
+f ./usr/sbin/ping -> 
+f ./usr/sbin/ping6 -> 
+f ./usr/sbin/pipe_progress -> 
+f ./usr/sbin/pivot_root -> 
+f ./usr/sbin/pkill -> 
+f ./usr/sbin/pmap -> 
+f ./usr/sbin/popmaildir -> 
+f ./usr/sbin/poweroff -> 
+f ./usr/sbin/powertop -> 
+f ./usr/sbin/printenv -> 
+f ./usr/sbin/printf -> 
+f ./usr/sbin/ps -> 
+f ./usr/sbin/pscan -> 
+f ./usr/sbin/pstree -> 
+f ./usr/sbin/pwd -> 
+f ./usr/sbin/pwdx -> 
+f ./usr/sbin/raidautorun -> 
+f ./usr/sbin/rdate -> 
+f ./usr/sbin/rdev -> 
+f ./usr/sbin/readahead -> 
+f ./usr/sbin/readlink -> 
+f ./usr/sbin/readprofile -> 
+f ./usr/sbin/realpath -> 
+f ./usr/sbin/reboot -> 
+f ./usr/sbin/reformime -> 
+f ./usr/sbin/remove-shell -> 
+f ./usr/sbin/renice -> 
+f ./usr/sbin/reset -> 
+f ./usr/sbin/resize -> 
+f ./usr/sbin/resume -> 
+f ./usr/sbin/rev -> 
+f ./usr/sbin/rfkill -> 
+f ./usr/sbin/rm -> 
+f ./usr/sbin/rmdir -> 
+f ./usr/sbin/rmmod -> 
+f ./usr/sbin/route -> 
+f ./usr/sbin/rpm -> 
+f ./usr/sbin/rpm2cpio -> 
+f ./usr/sbin/rtcwake -> 
+f ./usr/sbin/run-init -> 
+f ./usr/sbin/run-parts -> 
+f ./usr/sbin/runlevel -> 
+f ./usr/sbin/runsv -> 
+f ./usr/sbin/runsvdir -> 
+f ./usr/sbin/rx -> 
+f ./usr/sbin/script -> 
+f ./usr/sbin/scriptreplay -> 
+f ./usr/sbin/sed -> 
+f ./usr/sbin/seedrng -> 
+f ./usr/sbin/sendmail -> 
+f ./usr/sbin/seq -> 
+f ./usr/sbin/setarch -> 
+f ./usr/sbin/setconsole -> 
+f ./usr/sbin/setfattr -> 
+f ./usr/sbin/setfont -> 
+f ./usr/sbin/setkeycodes -> 
+f ./usr/sbin/setlogcons -> 
+f ./usr/sbin/setpriv -> 
+f ./usr/sbin/setserial -> 
+f ./usr/sbin/setsid -> 
+f ./usr/sbin/setuidgid -> 
+f ./usr/sbin/sh -> 
+f ./usr/sbin/sha1sum -> 
+f ./usr/sbin/sha256sum -> 
+f ./usr/sbin/sha384sum -> 
+f ./usr/sbin/sha3sum -> 
+f ./usr/sbin/sha512sum -> 
+f ./usr/sbin/showkey -> 
+f ./usr/sbin/shred -> 
+f ./usr/sbin/shuf -> 
+f ./usr/sbin/slattach -> 
+f ./usr/sbin/sleep -> 
+f ./usr/sbin/smemcap -> 
+f ./usr/sbin/softlimit -> 
+f ./usr/sbin/sort -> 
+f ./usr/sbin/split -> 
+f ./usr/sbin/ssl_client -> 
+f ./usr/sbin/ssl_server -> 
+f ./usr/sbin/start-stop-daemon -> 
+f ./usr/sbin/stat -> 
+f ./usr/sbin/strings -> 
+f ./usr/sbin/stty -> 
+f ./usr/sbin/su -> 
+f ./usr/sbin/sulogin -> 
+f ./usr/sbin/sum -> 
+f ./usr/sbin/sv -> 
+f ./usr/sbin/svc -> 
+f ./usr/sbin/svlogd -> 
+f ./usr/sbin/svok -> 
+f ./usr/sbin/swapoff -> 
+f ./usr/sbin/swapon -> 
+f ./usr/sbin/switch_root -> 
+f ./usr/sbin/sync -> 
+f ./usr/sbin/sysctl -> 
+f ./usr/sbin/syslogd -> 
+f ./usr/sbin/tac -> 
+f ./usr/sbin/tail -> 
+f ./usr/sbin/tar -> 
+f ./usr/sbin/taskset -> 
+f ./usr/sbin/tcpsvd -> 
+f ./usr/sbin/tee -> 
+f ./usr/sbin/telnet -> 
+f ./usr/sbin/telnetd -> 
+f ./usr/sbin/test -> 
+f ./usr/sbin/tftp -> 
+f ./usr/sbin/tftpd -> 
+f ./usr/sbin/time -> 
+f ./usr/sbin/timeout -> 
+f ./usr/sbin/top -> 
+f ./usr/sbin/touch -> 
+f ./usr/sbin/tr -> 
+f ./usr/sbin/traceroute -> 
+f ./usr/sbin/traceroute6 -> 
+f ./usr/sbin/tree -> 
+f ./usr/sbin/true -> 
+f ./usr/sbin/truncate -> 
+f ./usr/sbin/ts -> 
+f ./usr/sbin/tsort -> 
+f ./usr/sbin/tty -> 
+f ./usr/sbin/ttysize -> 
+f ./usr/sbin/tunctl -> 
+f ./usr/sbin/ubiattach -> 
+f ./usr/sbin/ubidetach -> 
+f ./usr/sbin/ubimkvol -> 
+f ./usr/sbin/ubirename -> 
+f ./usr/sbin/ubirmvol -> 
+f ./usr/sbin/ubirsvol -> 
+f ./usr/sbin/ubiupdatevol -> 
+f ./usr/sbin/udhcpc -> 
+f ./usr/sbin/udhcpc6 -> 
+f ./usr/sbin/udhcpd -> 
+f ./usr/sbin/udpsvd -> 
+f ./usr/sbin/uevent -> 
+f ./usr/sbin/umount -> 
+f ./usr/sbin/uname -> 
+f ./usr/sbin/unexpand -> 
+f ./usr/sbin/uniq -> 
+f ./usr/sbin/unix2dos -> 
+f ./usr/sbin/unlink -> 
+f ./usr/sbin/unlzma -> 
+f ./usr/sbin/unlzop -> 
+f ./usr/sbin/unshare -> 
+f ./usr/sbin/unxz -> 
+f ./usr/sbin/unzip -> 
+f ./usr/sbin/uptime -> 
+f ./usr/sbin/users -> 
+f ./usr/sbin/usleep -> 
+f ./usr/sbin/uudecode -> 
+f ./usr/sbin/uuencode -> 
+f ./usr/sbin/uuidgen -> 
+f ./usr/sbin/vconfig -> 
+f ./usr/sbin/vi -> 
+f ./usr/sbin/vlock -> 
+f ./usr/sbin/vmstat -> 
+f ./usr/sbin/volname -> 
+f ./usr/sbin/w -> 
+f ./usr/sbin/wall -> 
+f ./usr/sbin/watch -> 
+f ./usr/sbin/watchdog -> 
+f ./usr/sbin/wc -> 
+f ./usr/sbin/wget -> 
+f ./usr/sbin/which -> 
+f ./usr/sbin/who -> 
+f ./usr/sbin/whoami -> 
+f ./usr/sbin/whois -> 
+f ./usr/sbin/xargs -> 
+f ./usr/sbin/xxd -> 
+f ./usr/sbin/xz -> 
+f ./usr/sbin/xzcat -> 
+f ./usr/sbin/yes -> 
+f ./usr/sbin/zcat -> 
+f ./usr/sbin/zcip -> 
+f ./命令/FAT属性 -> 
+f ./命令/MD5校验 -> 
+f ./命令/SHA1校验 -> 
+f ./命令/SHA256校验 -> 
+f ./命令/SHA384校验 -> 
+f ./命令/SHA3校验 -> 
+f ./命令/SHA512校验 -> 
+f ./命令/SSL客户端 -> 
+f ./命令/SSL服务端 -> 
+f ./命令/TCP服务 -> 
+f ./命令/UDP服务 -> 
+f ./命令/[ -> 
+f ./命令/[[ -> 
+f ./命令/acpid -> 
+f ./命令/add-shell -> 
+f ./命令/addgroup -> 
+f ./命令/adduser -> 
+f ./命令/adjtimex -> 
+f ./命令/arch -> 
+f ./命令/arp -> 
+f ./命令/arping -> 
+f ./命令/ascii -> 
+f ./命令/ash -> 
+f ./命令/awk -> 
+f ./命令/base32 -> 
+f ./命令/base64 -> 
+f ./命令/basename -> 
+f ./命令/bbconfig -> 
+f ./命令/bc -> 
+f ./命令/beep -> 
+f ./命令/blkdiscard -> 
+f ./命令/blkid -> 
+f ./命令/blockdev -> 
+f ./命令/bootchartd -> 
+f ./命令/brctl -> 
+f ./命令/bunzip2 -> 
+f ./命令/bzcat -> 
+f ./命令/bzip2 -> 
+f ./命令/cal -> 
+f ./命令/cat -> 
+f ./命令/chat -> 
+f ./命令/chattr -> 
+f ./命令/chgrp -> 
+f ./命令/chmod -> 
+f ./命令/chown -> 
+f ./命令/chpasswd -> 
+f ./命令/chpst -> 
+f ./命令/chroot -> 
+f ./命令/chrt -> 
+f ./命令/chvt -> 
+f ./命令/cksum -> 
+f ./命令/clear -> 
+f ./命令/cmp -> 
+f ./命令/comm -> 
+f ./命令/conspy -> 
+f ./命令/cp -> 
+f ./命令/cpio -> 
+f ./命令/crc32 -> 
+f ./命令/crond -> 
+f ./命令/crontab -> 
+f ./命令/cryptpw -> 
+f ./命令/cttyhack -> 
+f ./命令/cut -> 
+f ./命令/date -> 
+f ./命令/dc -> 
+f ./命令/dd -> 
+f ./命令/deallocvt -> 
+f ./命令/delgroup -> 
+f ./命令/deluser -> 
+f ./命令/depmod -> 
+f ./命令/devmem -> 
+f ./命令/df -> 
+f ./命令/dhcprelay -> 
+f ./命令/diff -> 
+f ./命令/dirname -> 
+f ./命令/dmesg -> 
+f ./命令/dnsd -> 
+f ./命令/dnsdomainname -> 
+f ./命令/dos2unix -> 
+f ./命令/dpkg -> 
+f ./命令/dpkg-deb -> 
+f ./命令/du -> 
+f ./命令/dumpkmap -> 
+f ./命令/dumpleases -> 
+f ./命令/echo -> 
+f ./命令/ed -> 
+f ./命令/egrep -> 
+f ./命令/eject -> 
+f ./命令/env -> 
+f ./命令/envdir -> 
+f ./命令/envuidgid -> 
+f ./命令/ether-wake -> 
+f ./命令/expand -> 
+f ./命令/expr -> 
+f ./命令/factor -> 
+f ./命令/fakeidentd -> 
+f ./命令/fallocate -> 
+f ./命令/false -> 
+f ./命令/fatattr -> 
+f ./命令/fbset -> 
+f ./命令/fbsplash -> 
+f ./命令/fdflush -> 
+f ./命令/fdformat -> 
+f ./命令/fdisk -> 
+f ./命令/fgconsole -> 
+f ./命令/fgrep -> 
+f ./命令/find -> 
+f ./命令/findfs -> 
+f ./命令/flock -> 
+f ./命令/fold -> 
+f ./命令/free -> 
+f ./命令/freeramdisk -> 
+f ./命令/fsck -> 
+f ./命令/fsck.minix -> 
+f ./命令/fsfreeze -> 
+f ./命令/fstrim -> 
+f ./命令/fsync -> 
+f ./命令/ftpd -> 
+f ./命令/ftpget -> 
+f ./命令/ftpput -> 
+f ./命令/fuser -> 
+f ./命令/getfattr -> 
+f ./命令/getopt -> 
+f ./命令/getty -> 
+f ./命令/grep -> 
+f ./命令/groups -> 
+f ./命令/gunzip -> 
+f ./命令/gzip -> 
+f ./命令/halt -> 
+f ./命令/hd -> 
+f ./命令/hdparm -> 
+f ./命令/head -> 
+f ./命令/hexdump -> 
+f ./命令/hexedit -> 
+f ./命令/hostid -> 
+f ./命令/hostname -> 
+f ./命令/httpd -> 
+f ./命令/hush -> 
+f ./命令/hwclock -> 
+f ./命令/i2cdetect -> 
+f ./命令/i2cdump -> 
+f ./命令/i2cget -> 
+f ./命令/i2cset -> 
+f ./命令/i2ctransfer -> 
+f ./命令/id -> 
+f ./命令/ifconfig -> 
+f ./命令/ifdown -> 
+f ./命令/ifenslave -> 
+f ./命令/ifplugd -> 
+f ./命令/ifup -> 
+f ./命令/inetd -> 
+f ./命令/init -> 
+f ./命令/inotifyd -> 
+f ./命令/insmod -> 
+f ./命令/install -> 
+f ./命令/ionice -> 
+f ./命令/iostat -> 
+f ./命令/ip -> 
+f ./命令/ipaddr -> 
+f ./命令/ipcalc -> 
+f ./命令/ipcrm -> 
+f ./命令/ipcs -> 
+f ./命令/iplink -> 
+f ./命令/ipneigh -> 
+f ./命令/iproute -> 
+f ./命令/iprule -> 
+f ./命令/iptunnel -> 
+f ./命令/kbd_mode -> 
+f ./命令/kill -> 
+f ./命令/killall -> 
+f ./命令/killall5 -> 
+f ./命令/klogd -> 
+f ./命令/last -> 
+f ./命令/less -> 
+f ./命令/link -> 
+f ./命令/linux32 -> 
+f ./命令/linux64 -> 
+f ./命令/linuxrc -> 
+f ./命令/ln -> 
+f ./命令/loadfont -> 
+f ./命令/loadkmap -> 
+f ./命令/logger -> 
+f ./命令/login -> 
+f ./命令/logname -> 
+f ./命令/logread -> 
+f ./命令/losetup -> 
+f ./命令/lpd -> 
+f ./命令/lpq -> 
+f ./命令/lpr -> 
+f ./命令/ls -> 
+f ./命令/lsattr -> 
+f ./命令/lsblk -> 
+f ./命令/lsmod -> 
+f ./命令/lsof -> 
+f ./命令/lspci -> 
+f ./命令/lsscsi -> 
+f ./命令/lsusb -> 
+f ./命令/lzcat -> 
+f ./命令/lzma -> 
+f ./命令/lzop -> 
+f ./命令/lzopcat -> 
+f ./命令/makedevs -> 
+f ./命令/makemime -> 
+f ./命令/man -> 
+f ./命令/md5sum -> 
+f ./命令/mdev -> 
+f ./命令/mesg -> 
+f ./命令/microcom -> 
+f ./命令/mim -> 
+f ./命令/mkdir -> 
+f ./命令/mkdosfs -> 
+f ./命令/mke2fs -> 
+f ./命令/mkfifo -> 
+f ./命令/mkfs.ext2 -> 
+f ./命令/mkfs.minix -> 
+f ./命令/mkfs.vfat -> 
+f ./命令/mknod -> 
+f ./命令/mkpasswd -> 
+f ./命令/mkswap -> 
+f ./命令/mktemp -> 
+f ./命令/modinfo -> 
+f ./命令/modprobe -> 
+f ./命令/more -> 
+f ./命令/mount -> 
+f ./命令/mountpoint -> 
+f ./命令/mpstat -> 
+f ./命令/mt -> 
+f ./命令/mv -> 
+f ./命令/nameif -> 
+f ./命令/nanddump -> 
+f ./命令/nandwrite -> 
+f ./命令/nbd-client -> 
+f ./命令/nc -> 
+f ./命令/netstat -> 
+f ./命令/nice -> 
+f ./命令/nl -> 
+f ./命令/nmeter -> 
+f ./命令/nohup -> 
+f ./命令/nologin -> 
+f ./命令/nproc -> 
+f ./命令/nsenter -> 
+f ./命令/nslookup -> 
+f ./命令/ntpd -> 
+f ./命令/od -> 
+f ./命令/openvt -> 
+f ./命令/partprobe -> 
+f ./命令/passwd -> 
+f ./命令/paste -> 
+f ./命令/patch -> 
+f ./命令/pgrep -> 
+f ./命令/pidof -> 
+f ./命令/ping -> 
+f ./命令/ping6 -> 
+f ./命令/pipe_progress -> 
+f ./命令/pivot_root -> 
+f ./命令/pkill -> 
+f ./命令/pmap -> 
+f ./命令/popmaildir -> 
+f ./命令/poweroff -> 
+f ./命令/powertop -> 
+f ./命令/printenv -> 
+f ./命令/printf -> 
+f ./命令/ps -> 
+f ./命令/pscan -> 
+f ./命令/pstree -> 
+f ./命令/pwd -> 
+f ./命令/pwdx -> 
+f ./命令/raidautorun -> 
+f ./命令/rdate -> 
+f ./命令/rdev -> 
+f ./命令/readahead -> 
+f ./命令/readlink -> 
+f ./命令/readprofile -> 
+f ./命令/realpath -> 
+f ./命令/reboot -> 
+f ./命令/reformime -> 
+f ./命令/remove-shell -> 
+f ./命令/renice -> 
+f ./命令/reset -> 
+f ./命令/resize -> 
+f ./命令/resume -> 
+f ./命令/rev -> 
+f ./命令/rfkill -> 
+f ./命令/rm -> 
+f ./命令/rmdir -> 
+f ./命令/rmmod -> 
+f ./命令/route -> 
+f ./命令/rpm -> 
+f ./命令/rpm2cpio -> 
+f ./命令/rpm转归档 -> 
+f ./命令/rtcwake -> 
+f ./命令/run-init -> 
+f ./命令/run-parts -> 
+f ./命令/runlevel -> 
+f ./命令/runsv -> 
+f ./命令/runsvdir -> 
+f ./命令/rx -> 
+f ./命令/script -> 
+f ./命令/scriptreplay -> 
+f ./命令/sed -> 
+f ./命令/seedrng -> 
+f ./命令/sendmail -> 
+f ./命令/seq -> 
+f ./命令/setarch -> 
+f ./命令/setconsole -> 
+f ./命令/setfattr -> 
+f ./命令/setfont -> 
+f ./命令/setkeycodes -> 
+f ./命令/setlogcons -> 
+f ./命令/setpriv -> 
+f ./命令/setserial -> 
+f ./命令/setsid -> 
+f ./命令/setuidgid -> 
+f ./命令/sh -> 
+f ./命令/sha1sum -> 
+f ./命令/sha256sum -> 
+f ./命令/sha384sum -> 
+f ./命令/sha3sum -> 
+f ./命令/sha512sum -> 
+f ./命令/showkey -> 
+f ./命令/shred -> 
+f ./命令/shuf -> 
+f ./命令/slattach -> 
+f ./命令/sleep -> 
+f ./命令/smemcap -> 
+f ./命令/softlimit -> 
+f ./命令/sort -> 
+f ./命令/split -> 
+f ./命令/ssl_client -> 
+f ./命令/ssl_server -> 
+f ./命令/start-stop-daemon -> 
+f ./命令/stat -> 
+f ./命令/strings -> 
+f ./命令/stty -> 
+f ./命令/su -> 
+f ./命令/sulogin -> 
+f ./命令/sum -> 
+f ./命令/sv -> 
+f ./命令/svc -> 
+f ./命令/svlogd -> 
+f ./命令/svok -> 
+f ./命令/swapoff -> 
+f ./命令/swapon -> 
+f ./命令/switch_root -> 
+f ./命令/sync -> 
+f ./命令/sysctl -> 
+f ./命令/syslogd -> 
+f ./命令/tac -> 
+f ./命令/tail -> 
+f ./命令/tar -> 
+f ./命令/taskset -> 
+f ./命令/tcpsvd -> 
+f ./命令/tee -> 
+f ./命令/telnet -> 
+f ./命令/telnetd -> 
+f ./命令/test -> 
+f ./命令/tftp -> 
+f ./命令/tftpd -> 
+f ./命令/time -> 
+f ./命令/timeout -> 
+f ./命令/top -> 
+f ./命令/touch -> 
+f ./命令/tr -> 
+f ./命令/traceroute -> 
+f ./命令/traceroute6 -> 
+f ./命令/tree -> 
+f ./命令/true -> 
+f ./命令/truncate -> 
+f ./命令/ts -> 
+f ./命令/tsort -> 
+f ./命令/tty -> 
+f ./命令/ttysize -> 
+f ./命令/tunctl -> 
+f ./命令/ubiattach -> 
+f ./命令/ubidetach -> 
+f ./命令/ubimkvol -> 
+f ./命令/ubirename -> 
+f ./命令/ubirmvol -> 
+f ./命令/ubirsvol -> 
+f ./命令/ubiupdatevol -> 
+f ./命令/udhcpc -> 
+f ./命令/udhcpc6 -> 
+f ./命令/udhcpd -> 
+f ./命令/udpsvd -> 
+f ./命令/uevent -> 
+f ./命令/umount -> 
+f ./命令/uname -> 
+f ./命令/unexpand -> 
+f ./命令/uniq -> 
+f ./命令/unix2dos -> 
+f ./命令/unlink -> 
+f ./命令/unlzma -> 
+f ./命令/unlzop -> 
+f ./命令/unshare -> 
+f ./命令/unxz -> 
+f ./命令/unzip -> 
+f ./命令/uptime -> 
+f ./命令/users -> 
+f ./命令/usleep -> 
+f ./命令/uudecode -> 
+f ./命令/uuencode -> 
+f ./命令/uuidgen -> 
+f ./命令/vconfig -> 
+f ./命令/vi -> 
+f ./命令/vlock -> 
+f ./命令/vmstat -> 
+f ./命令/volname -> 
+f ./命令/w -> 
+f ./命令/wall -> 
+f ./命令/watch -> 
+f ./命令/watchdog -> 
+f ./命令/wc -> 
+f ./命令/wget -> 
+f ./命令/which -> 
+f ./命令/who -> 
+f ./命令/whoami -> 
+f ./命令/whois -> 
+f ./命令/xargs -> 
+f ./命令/xxd -> 
+f ./命令/xz -> 
+f ./命令/xzcat -> 
+f ./命令/yes -> 
+f ./命令/zcat -> 
+f ./命令/zcip -> 
+f ./命令/三二模式 -> 
+f ./命令/三二编码 -> 
+f ./命令/上传文件 -> 
+f ./命令/下载 -> 
+f ./命令/下载文件 -> 
+f ./命令/丢弃块 -> 
+f ./命令/串口终端 -> 
+f ./命令/主机名 -> 
+f ./命令/主机标识 -> 
+f ./命令/传I2C -> 
+f ./命令/依赖模块 -> 
+f ./命令/假 -> 
+f ./命令/假认证 -> 
+f ./命令/停机 -> 
+f ./命令/免挂断 -> 
+f ./命令/入命名空间 -> 
+f ./命令/全终止 -> 
+f ./命令/全终止五 -> 
+f ./命令/八进制转储 -> 
+f ./命令/六四模式 -> 
+f ./命令/六四编码 -> 
+f ./命令/关交换 -> 
+f ./命令/关机 -> 
+f ./命令/内存 -> 
+f ./命令/内存快照 -> 
+f ./命令/内存读写 -> 
+f ./命令/内核参数 -> 
+f ./命令/内核日志 -> 
+f ./命令/内核日志守护 -> 
+f ./命令/写NAND -> 
+f ./命令/写日志 -> 
+f ./命令/冻结文件系统 -> 
+f ./命令/分割 -> 
+f ./命令/分区 -> 
+f ./命令/分流 -> 
+f ./命令/分页 -> 
+f ./命令/切列 -> 
+f ./命令/切换根 -> 
+f ./命令/切换用户 -> 
+f ./命令/切终端 -> 
+f ./命令/列PCI -> 
+f ./命令/列SCSI -> 
+f ./命令/列USB -> 
+f ./命令/列块设备 -> 
+f ./命令/列属性 -> 
+f ./命令/列打开文件 -> 
+f ./命令/列模块 -> 
+f ./命令/列目录 -> 
+f ./命令/初始化 -> 
+f ./命令/删UBI卷 -> 
+f ./命令/删壳 -> 
+f ./命令/删用户 -> 
+f ./命令/删目录 -> 
+f ./命令/删组 -> 
+f ./命令/删进程间 -> 
+f ./命令/删链接 -> 
+f ./命令/删除 -> 
+f ./命令/刷新软驱 -> 
+f ./命令/前台终端 -> 
+f ./命令/功耗观察 -> 
+f ./命令/加壳 -> 
+f ./命令/加密密码 -> 
+f ./命令/加用户 -> 
+f ./命令/加组 -> 
+f ./命令/加行号 -> 
+f ./命令/加载字体 -> 
+f ./命令/加载模块 -> 
+f ./命令/加载键图 -> 
+f ./命令/包deb -> 
+f ./命令/包管理 -> 
+f ./命令/包管理rpm -> 
+f ./命令/十六进制 -> 
+f ./命令/十六进制显示 -> 
+f ./命令/十六进制编辑 -> 
+f ./命令/十六进制转储 -> 
+f ./命令/单用户登录 -> 
+f ./命令/占用进程 -> 
+f ./命令/卷名 -> 
+f ./命令/卸UBI -> 
+f ./命令/卸载 -> 
+f ./命令/卸载模块 -> 
+f ./命令/压缩bz2 -> 
+f ./命令/压缩gz -> 
+f ./命令/压缩lzma -> 
+f ./命令/压缩lzop -> 
+f ./命令/压缩xz -> 
+f ./命令/去重 -> 
+f ./命令/双左括号 -> 
+f ./命令/反向显示 -> 
+f ./命令/反转行 -> 
+f ./命令/发邮件 -> 
+f ./命令/取I2C -> 
+f ./命令/取基名 -> 
+f ./命令/取属性 -> 
+f ./命令/取目录名 -> 
+f ./命令/同步 -> 
+f ./命令/同步文件 -> 
+f ./命令/启停守护 -> 
+f ./命令/启动图 -> 
+f ./命令/启动脚本 -> 
+f ./命令/命名网卡 -> 
+f ./命令/唤醒 -> 
+f ./命令/回放终端 -> 
+f ./命令/回显 -> 
+f ./命令/因数 -> 
+f ./命令/固定搜索 -> 
+f ./命令/在线用户 -> 
+f ./命令/地址中继 -> 
+f ./命令/地址客户端 -> 
+f ./命令/地址客户端6 -> 
+f ./命令/地址探测 -> 
+f ./命令/地址服务 -> 
+f ./命令/地址管理 -> 
+f ./命令/地址解析 -> 
+f ./命令/地址计算 -> 
+f ./命令/块复制 -> 
+f ./命令/块标识 -> 
+f ./命令/块裁剪 -> 
+f ./命令/块设备 -> 
+f ./命令/域名 -> 
+f ./命令/域名服务 -> 
+f ./命令/域名查询 -> 
+f ./命令/域名注册 -> 
+f ./命令/壳 -> 
+f ./命令/处理器数 -> 
+f ./命令/处理器统计 -> 
+f ./命令/复制 -> 
 f ./命令/多合一 -> 
+f ./命令/字段处理 -> 
+f ./命令/字符转换 -> 
+f ./命令/安装 -> 
+f ./命令/定时唤醒 -> 
+f ./命令/定时守护 -> 
+f ./命令/定时表 -> 
+f ./命令/密码 -> 
+f ./命令/导出键图 -> 
+f ./命令/射频开关 -> 
+f ./命令/展开制表 -> 
+f ./命令/左括号 -> 
+f ./命令/差异 -> 
+f ./命令/帧缓冲 -> 
+f ./命令/帧缓冲动画 -> 
+f ./命令/并排 -> 
+f ./命令/广播 -> 
+f ./命令/建DOS文件系统 -> 
+f ./命令/建UBI卷 -> 
+f ./命令/建ext2 -> 
+f ./命令/建ext文件系统 -> 
+f ./命令/建minix -> 
+f ./命令/建vfat -> 
+f ./命令/建临时 -> 
+f ./命令/建交换 -> 
+f ./命令/建密码 -> 
+f ./命令/建文件 -> 
+f ./命令/建目录 -> 
+f ./命令/建管道 -> 
+f ./命令/建节点 -> 
+f ./命令/建设备 -> 
+f ./命令/开交换 -> 
+f ./命令/开终端 -> 
+f ./命令/弹出 -> 
+f ./命令/归档 -> 
+f ./命令/当前目录 -> 
+f ./命令/录终端 -> 
+f ./命令/循环校验 -> 
+f ./命令/微睡 -> 
+f ./命令/性能剖析 -> 
+f ./命令/我是谁 -> 
+f ./命令/截断 -> 
+f ./命令/所属组 -> 
+f ./命令/手册 -> 
+f ./命令/打包 -> 
+f ./命令/打印 -> 
+f ./命令/打印服务 -> 
+f ./命令/打印环境 -> 
+f ./命令/打印队列 -> 
+f ./命令/打补丁 -> 
+f ./命令/扩展搜索 -> 
+f ./命令/批量执行 -> 
+f ./命令/批量运行 -> 
+f ./命令/找文件系统 -> 
+f ./命令/折行 -> 
+f ./命令/拓扑排序 -> 
+f ./命令/拨号对话 -> 
+f ./命令/挂SLIP -> 
+f ./命令/挂UBI -> 
+f ./命令/挂载 -> 
+f ./命令/挂载点 -> 
+f ./命令/换根 -> 
+f ./命令/排序 -> 
+f ./命令/探测I2C -> 
+f ./命令/探测分区 -> 
+f ./命令/接收文件 -> 
+f ./命令/控终端 -> 
+f ./命令/控进程 -> 
+f ./命令/提取字符串 -> 
+f ./命令/插入模块 -> 
+f ./命令/搜索 -> 
+f ./命令/播种随机 -> 
+f ./命令/擦除 -> 
+f ./命令/收制表 -> 
+f ./命令/收邮件 -> 
+f ./命令/改UBI卷名 -> 
+f ./命令/改优先级 -> 
+f ./命令/改密码 -> 
+f ./命令/改属主 -> 
+f ./命令/改属性 -> 
+f ./命令/改权限 -> 
+f ./命令/改组 -> 
+f ./命令/改邮件 -> 
+f ./命令/数列 -> 
+f ./命令/文件事件 -> 
+f ./命令/文件服务 -> 
+f ./命令/文件锁 -> 
+f ./命令/日历 -> 
+f ./命令/日期 -> 
+f ./命令/时间守护 -> 
+f ./命令/时间戳 -> 
+f ./命令/显示 -> 
+f ./命令/显示bz2 -> 
+f ./命令/显示gz -> 
+f ./命令/显示lz -> 
+f ./命令/显示lzop -> 
+f ./命令/显示xz -> 
+f ./命令/显示头 -> 
+f ./命令/显示尾 -> 
+f ./命令/显示配置 -> 
+f ./命令/显示键 -> 
+f ./命令/更多 -> 
+f ./命令/更新UBI卷 -> 
+f ./命令/服务命令 -> 
+f ./命令/服务控制 -> 
+f ./命令/服务日志 -> 
+f ./命令/服务检查 -> 
+f ./命令/服务目录 -> 
+f ./命令/服务运行 -> 
+f ./命令/架构 -> 
+f ./命令/查找 -> 
+f ./命令/查找命令 -> 
+f ./命令/查找进程 -> 
+f ./命令/树 -> 
+f ./命令/校时 -> 
+f ./命令/校验和 -> 
+f ./命令/根设备 -> 
+f ./命令/格式化软盘 -> 
+f ./命令/格式化输出 -> 
+f ./命令/检查minix -> 
+f ./命令/检查文件系统 -> 
+f ./命令/模块信息 -> 
+f ./命令/比较 -> 
+f ./命令/求共同 -> 
+f ./命令/洗牌 -> 
+f ./命令/流编辑 -> 
+f ./命令/测试 -> 
+f ./命令/消息开关 -> 
+f ./命令/清屏 -> 
+f ./命令/状态 -> 
+f ./命令/环回设备 -> 
+f ./命令/环境 -> 
+f ./命令/环境目录 -> 
+f ./命令/环境身份 -> 
+f ./命令/生成UUID -> 
+f ./命令/用户 -> 
+f ./命令/电源事件守护 -> 
+f ./命令/登录 -> 
+f ./命令/登录名 -> 
+f ./命令/登录终端 -> 
+f ./命令/登录记录 -> 
+f ./命令/监视 -> 
+f ./命令/目录用量 -> 
+f ./命令/看终端 -> 
+f ./命令/看门狗 -> 
+f ./命令/真 -> 
+f ./命令/真实路径 -> 
+f ./命令/睡眠 -> 
+f ./命令/码表 -> 
+f ./命令/硬件时钟 -> 
+f ./命令/硬盘参数 -> 
+f ./命令/硬链接 -> 
+f ./命令/磁带 -> 
+f ./命令/磁盘用量 -> 
+f ./命令/禁登录 -> 
+f ./命令/离命名空间 -> 
+f ./命令/租约表 -> 
+f ./命令/移动 -> 
+f ./命令/简单文件传输 -> 
+f ./命令/简单文件服务 -> 
+f ./命令/简单校验 -> 
+f ./命令/简壳 -> 
+f ./命令/管道进度 -> 
+f ./命令/系统信息 -> 
+f ./命令/系统日志 -> 
+f ./命令/系统监视 -> 
+f ./命令/终止 -> 
+f ./命令/终止进程 -> 
+f ./命令/终端名 -> 
+f ./命令/终端尺寸 -> 
+f ./命令/终端设置 -> 
+f ./命令/绑处理器 -> 
+f ./命令/编码uu -> 
+f ./命令/编辑器 -> 
+f ./命令/网卡停 -> 
+f ./命令/网卡启 -> 
+f ./命令/网卡绑定 -> 
+f ./命令/网卡配置 -> 
+f ./命令/网服务守护 -> 
+f ./命令/网桥控制 -> 
+f ./命令/网线守护 -> 
+f ./命令/网络 -> 
+f ./命令/网络唤醒 -> 
+f ./命令/网络块客户端 -> 
+f ./命令/网络时间 -> 
+f ./命令/网络状态 -> 
+f ./命令/网络连接 -> 
+f ./命令/网页服务 -> 
+f ./命令/自动阵列 -> 
+f ./命令/虚拟内存统计 -> 
+f ./命令/虚拟网卡 -> 
+f ./命令/蜂鸣 -> 
+f ./命令/行编辑 -> 
+f ./命令/表达式 -> 
+f ./命令/规则管理 -> 
+f ./命令/解压bz2 -> 
+f ./命令/解压gz -> 
+f ./命令/解压lzma -> 
+f ./命令/解压lzop -> 
+f ./命令/解压xz -> 
+f ./命令/解压zip -> 
+f ./命令/解析选项 -> 
+f ./命令/解码uu -> 
+f ./命令/计数 -> 
+f ./命令/计时 -> 
+f ./命令/计算器 -> 
+f ./命令/设I2C -> 
+f ./命令/设串口 -> 
+f ./命令/设会话 -> 
+f ./命令/设备事件 -> 
+f ./命令/设备管理 -> 
+f ./命令/设字体 -> 
+f ./命令/设属性 -> 
+f ./命令/设控制台 -> 
+f ./命令/设日志台 -> 
+f ./命令/设权限 -> 
+f ./命令/设架构 -> 
+f ./命令/设身份 -> 
+f ./命令/设键码 -> 
+f ./命令/读I2C -> 
+f ./命令/读NAND -> 
+f ./命令/读日志 -> 
+f ./命令/读链接 -> 
+f ./命令/谁在线 -> 
+f ./命令/调UBI卷 -> 
+f ./命令/调优先级 -> 
+f ./命令/调整大小 -> 
+f ./命令/调调度 -> 
+f ./命令/资源监视 -> 
+f ./命令/路由 -> 
+f ./命令/路由管理 -> 
+f ./命令/路由跟踪 -> 
+f ./命令/路由跟踪6 -> 
+f ./命令/身份 -> 
+f ./命令/转dos -> 
+f ./命令/转unix -> 
+f ./命令/转移根 -> 
+f ./命令/软限制 -> 
+f ./命令/轻壳 -> 
+f ./命令/输入输出统计 -> 
+f ./命令/输入输出调度 -> 
+f ./命令/运行初始化 -> 
+f ./命令/运行时间 -> 
+f ./命令/运行级别 -> 
+f ./命令/进程 -> 
+f ./命令/进程内存 -> 
+f ./命令/进程号 -> 
+f ./命令/进程扫描 -> 
+f ./命令/进程树 -> 
+f ./命令/进程目录 -> 
+f ./命令/进程间 -> 
+f ./命令/远程登录 -> 
+f ./命令/远程登录服务 -> 
+f ./命令/连通测试 -> 
+f ./命令/连通测试6 -> 
+f ./命令/逆波兰计算 -> 
+f ./命令/造邮件 -> 
+f ./命令/邮递 -> 
+f ./命令/邻居表 -> 
+f ./命令/释放内存盘 -> 
+f ./命令/释放终端 -> 
+f ./命令/重启 -> 
+f ./命令/重复是 -> 
+f ./命令/重置终端 -> 
+f ./命令/链接 -> 
+f ./命令/链路管理 -> 
+f ./命令/锁终端 -> 
+f ./命令/键盘模式 -> 
+f ./命令/限时 -> 
+f ./命令/隧道管理 -> 
+f ./命令/隧道网卡 -> 
+f ./命令/零配置地址 -> 
+f ./命令/预分配 -> 
+f ./命令/预读 -> 
 f ./库/Scrt1.o -> 
 f ./库/crt1.o -> 
 f ./库/crti.o -> 
@@ -283,444 +2756,15 @@ f ./资源/include/wait.h ->
 f ./资源/include/wchar.h -> 
 f ./资源/include/wctype.h -> 
 f ./资源/include/wordexp.h -> 
-l ./bb -> busybox
-l ./bin/ash -> busybox
-l ./bin/base64 -> busybox
-l ./bin/sh -> busybox
 l ./dev -> 设备
 l ./etc -> 章程
 l ./init -> 初始
 l ./lib -> 库
 l ./proc -> 进程
-l ./sbin/ash -> ../../bin/ash
-l ./sbin/base64 -> ../../bin/base64
-l ./sbin/busybox -> ../../bin/busybox
-l ./sbin/sh -> ../../bin/sh
 l ./sys -> 系统
 l ./tmp -> 暂存
-l ./usr/bin/ash -> ../../bin/ash
-l ./usr/bin/base64 -> ../../bin/base64
-l ./usr/bin/busybox -> ../../bin/busybox
-l ./usr/bin/sh -> ../../bin/sh
 l ./usr/lib -> ../库
-l ./usr/sbin/ash -> ../../bin/ash
-l ./usr/sbin/base64 -> ../../bin/base64
-l ./usr/sbin/busybox -> ../../bin/busybox
-l ./usr/sbin/sh -> ../../bin/sh
 l ./初始 -> 命令/多合一
-l ./命令/FAT属性 -> 多合一
-l ./命令/MD5校验 -> 多合一
-l ./命令/SHA1校验 -> 多合一
-l ./命令/SHA256校验 -> 多合一
-l ./命令/SHA384校验 -> 多合一
-l ./命令/SHA3校验 -> 多合一
-l ./命令/SHA512校验 -> 多合一
-l ./命令/SSL客户端 -> 多合一
-l ./命令/SSL服务端 -> 多合一
-l ./命令/TCP服务 -> 多合一
-l ./命令/UDP服务 -> 多合一
-l ./命令/rpm转归档 -> 多合一
-l ./命令/sh -> 多合一
-l ./命令/三二模式 -> 多合一
-l ./命令/三二编码 -> 多合一
-l ./命令/上传文件 -> 多合一
-l ./命令/下载 -> 多合一
-l ./命令/下载文件 -> 多合一
-l ./命令/丢弃块 -> 多合一
-l ./命令/串口终端 -> 多合一
-l ./命令/主机名 -> 多合一
-l ./命令/主机标识 -> 多合一
-l ./命令/传I2C -> 多合一
-l ./命令/依赖模块 -> 多合一
-l ./命令/假 -> 多合一
-l ./命令/假认证 -> 多合一
-l ./命令/停机 -> 多合一
-l ./命令/免挂断 -> 多合一
-l ./命令/入命名空间 -> 多合一
-l ./命令/全终止 -> 多合一
-l ./命令/全终止五 -> 多合一
-l ./命令/八进制转储 -> 多合一
-l ./命令/六四模式 -> 多合一
-l ./命令/六四编码 -> 多合一
-l ./命令/关交换 -> 多合一
-l ./命令/关机 -> 多合一
-l ./命令/内存 -> 多合一
-l ./命令/内存快照 -> 多合一
-l ./命令/内存读写 -> 多合一
-l ./命令/内核参数 -> 多合一
-l ./命令/内核日志 -> 多合一
-l ./命令/内核日志守护 -> 多合一
-l ./命令/写NAND -> 多合一
-l ./命令/写日志 -> 多合一
-l ./命令/冻结文件系统 -> 多合一
-l ./命令/分割 -> 多合一
-l ./命令/分区 -> 多合一
-l ./命令/分流 -> 多合一
-l ./命令/分页 -> 多合一
-l ./命令/切列 -> 多合一
-l ./命令/切换根 -> 多合一
-l ./命令/切换用户 -> 多合一
-l ./命令/切终端 -> 多合一
-l ./命令/列PCI -> 多合一
-l ./命令/列SCSI -> 多合一
-l ./命令/列USB -> 多合一
-l ./命令/列块设备 -> 多合一
-l ./命令/列属性 -> 多合一
-l ./命令/列打开文件 -> 多合一
-l ./命令/列模块 -> 多合一
-l ./命令/列目录 -> 多合一
-l ./命令/初始化 -> 多合一
-l ./命令/删UBI卷 -> 多合一
-l ./命令/删壳 -> 多合一
-l ./命令/删用户 -> 多合一
-l ./命令/删目录 -> 多合一
-l ./命令/删组 -> 多合一
-l ./命令/删进程间 -> 多合一
-l ./命令/删链接 -> 多合一
-l ./命令/删除 -> 多合一
-l ./命令/刷新软驱 -> 多合一
-l ./命令/前台终端 -> 多合一
-l ./命令/功耗观察 -> 多合一
-l ./命令/加壳 -> 多合一
-l ./命令/加密密码 -> 多合一
-l ./命令/加用户 -> 多合一
-l ./命令/加组 -> 多合一
-l ./命令/加行号 -> 多合一
-l ./命令/加载字体 -> 多合一
-l ./命令/加载模块 -> 多合一
-l ./命令/加载键图 -> 多合一
-l ./命令/包deb -> 多合一
-l ./命令/包管理 -> 多合一
-l ./命令/包管理rpm -> 多合一
-l ./命令/十六进制 -> 多合一
-l ./命令/十六进制显示 -> 多合一
-l ./命令/十六进制编辑 -> 多合一
-l ./命令/十六进制转储 -> 多合一
-l ./命令/单用户登录 -> 多合一
-l ./命令/占用进程 -> 多合一
-l ./命令/卷名 -> 多合一
-l ./命令/卸UBI -> 多合一
-l ./命令/卸载 -> 多合一
-l ./命令/卸载模块 -> 多合一
-l ./命令/压缩bz2 -> 多合一
-l ./命令/压缩gz -> 多合一
-l ./命令/压缩lzma -> 多合一
-l ./命令/压缩lzop -> 多合一
-l ./命令/压缩xz -> 多合一
-l ./命令/去重 -> 多合一
-l ./命令/双左括号 -> 多合一
-l ./命令/反向显示 -> 多合一
-l ./命令/反转行 -> 多合一
-l ./命令/发邮件 -> 多合一
-l ./命令/取I2C -> 多合一
-l ./命令/取基名 -> 多合一
-l ./命令/取属性 -> 多合一
-l ./命令/取目录名 -> 多合一
-l ./命令/同步 -> 多合一
-l ./命令/同步文件 -> 多合一
-l ./命令/启停守护 -> 多合一
-l ./命令/启动图 -> 多合一
-l ./命令/启动脚本 -> 多合一
-l ./命令/命名网卡 -> 多合一
-l ./命令/唤醒 -> 多合一
-l ./命令/回放终端 -> 多合一
-l ./命令/回显 -> 多合一
-l ./命令/因数 -> 多合一
-l ./命令/固定搜索 -> 多合一
-l ./命令/在线用户 -> 多合一
-l ./命令/地址中继 -> 多合一
-l ./命令/地址客户端 -> 多合一
-l ./命令/地址客户端6 -> 多合一
-l ./命令/地址探测 -> 多合一
-l ./命令/地址服务 -> 多合一
-l ./命令/地址管理 -> 多合一
-l ./命令/地址解析 -> 多合一
-l ./命令/地址计算 -> 多合一
-l ./命令/块复制 -> 多合一
-l ./命令/块标识 -> 多合一
-l ./命令/块裁剪 -> 多合一
-l ./命令/块设备 -> 多合一
-l ./命令/域名 -> 多合一
-l ./命令/域名服务 -> 多合一
-l ./命令/域名查询 -> 多合一
-l ./命令/域名注册 -> 多合一
-l ./命令/壳 -> 多合一
-l ./命令/处理器数 -> 多合一
-l ./命令/处理器统计 -> 多合一
-l ./命令/复制 -> 多合一
-l ./命令/字段处理 -> 多合一
-l ./命令/字符转换 -> 多合一
-l ./命令/安装 -> 多合一
-l ./命令/定时唤醒 -> 多合一
-l ./命令/定时守护 -> 多合一
-l ./命令/定时表 -> 多合一
-l ./命令/密码 -> 多合一
-l ./命令/导出键图 -> 多合一
-l ./命令/射频开关 -> 多合一
-l ./命令/展开制表 -> 多合一
-l ./命令/左括号 -> 多合一
-l ./命令/差异 -> 多合一
-l ./命令/帧缓冲 -> 多合一
-l ./命令/帧缓冲动画 -> 多合一
-l ./命令/并排 -> 多合一
-l ./命令/广播 -> 多合一
-l ./命令/建DOS文件系统 -> 多合一
-l ./命令/建UBI卷 -> 多合一
-l ./命令/建ext2 -> 多合一
-l ./命令/建ext文件系统 -> 多合一
-l ./命令/建minix -> 多合一
-l ./命令/建vfat -> 多合一
-l ./命令/建临时 -> 多合一
-l ./命令/建交换 -> 多合一
-l ./命令/建密码 -> 多合一
-l ./命令/建文件 -> 多合一
-l ./命令/建目录 -> 多合一
-l ./命令/建管道 -> 多合一
-l ./命令/建节点 -> 多合一
-l ./命令/建设备 -> 多合一
-l ./命令/开交换 -> 多合一
-l ./命令/开终端 -> 多合一
-l ./命令/弹出 -> 多合一
-l ./命令/归档 -> 多合一
-l ./命令/当前目录 -> 多合一
-l ./命令/录终端 -> 多合一
-l ./命令/循环校验 -> 多合一
-l ./命令/微睡 -> 多合一
-l ./命令/性能剖析 -> 多合一
-l ./命令/我是谁 -> 多合一
-l ./命令/截断 -> 多合一
-l ./命令/所属组 -> 多合一
-l ./命令/手册 -> 多合一
-l ./命令/打包 -> 多合一
-l ./命令/打印 -> 多合一
-l ./命令/打印服务 -> 多合一
-l ./命令/打印环境 -> 多合一
-l ./命令/打印队列 -> 多合一
-l ./命令/打补丁 -> 多合一
-l ./命令/扩展搜索 -> 多合一
-l ./命令/批量执行 -> 多合一
-l ./命令/批量运行 -> 多合一
-l ./命令/找文件系统 -> 多合一
-l ./命令/折行 -> 多合一
-l ./命令/拓扑排序 -> 多合一
-l ./命令/拨号对话 -> 多合一
-l ./命令/挂SLIP -> 多合一
-l ./命令/挂UBI -> 多合一
-l ./命令/挂载 -> 多合一
-l ./命令/挂载点 -> 多合一
-l ./命令/换根 -> 多合一
-l ./命令/排序 -> 多合一
-l ./命令/探测I2C -> 多合一
-l ./命令/探测分区 -> 多合一
-l ./命令/接收文件 -> 多合一
-l ./命令/控终端 -> 多合一
-l ./命令/控进程 -> 多合一
-l ./命令/提取字符串 -> 多合一
-l ./命令/插入模块 -> 多合一
-l ./命令/搜索 -> 多合一
-l ./命令/播种随机 -> 多合一
-l ./命令/擦除 -> 多合一
-l ./命令/收制表 -> 多合一
-l ./命令/收邮件 -> 多合一
-l ./命令/改UBI卷名 -> 多合一
-l ./命令/改优先级 -> 多合一
-l ./命令/改密码 -> 多合一
-l ./命令/改属主 -> 多合一
-l ./命令/改属性 -> 多合一
-l ./命令/改权限 -> 多合一
-l ./命令/改组 -> 多合一
-l ./命令/改邮件 -> 多合一
-l ./命令/数列 -> 多合一
-l ./命令/文件事件 -> 多合一
-l ./命令/文件服务 -> 多合一
-l ./命令/文件锁 -> 多合一
-l ./命令/日历 -> 多合一
-l ./命令/日期 -> 多合一
-l ./命令/时间守护 -> 多合一
-l ./命令/时间戳 -> 多合一
-l ./命令/显示 -> 多合一
-l ./命令/显示bz2 -> 多合一
-l ./命令/显示gz -> 多合一
-l ./命令/显示lz -> 多合一
-l ./命令/显示lzop -> 多合一
-l ./命令/显示xz -> 多合一
-l ./命令/显示头 -> 多合一
-l ./命令/显示尾 -> 多合一
-l ./命令/显示配置 -> 多合一
-l ./命令/显示键 -> 多合一
-l ./命令/更多 -> 多合一
-l ./命令/更新UBI卷 -> 多合一
-l ./命令/服务命令 -> 多合一
-l ./命令/服务控制 -> 多合一
-l ./命令/服务日志 -> 多合一
-l ./命令/服务检查 -> 多合一
-l ./命令/服务目录 -> 多合一
-l ./命令/服务运行 -> 多合一
-l ./命令/架构 -> 多合一
-l ./命令/查找 -> 多合一
-l ./命令/查找命令 -> 多合一
-l ./命令/查找进程 -> 多合一
-l ./命令/树 -> 多合一
-l ./命令/校时 -> 多合一
-l ./命令/校验和 -> 多合一
-l ./命令/根设备 -> 多合一
-l ./命令/格式化软盘 -> 多合一
-l ./命令/格式化输出 -> 多合一
-l ./命令/检查minix -> 多合一
-l ./命令/检查文件系统 -> 多合一
-l ./命令/模块信息 -> 多合一
-l ./命令/比较 -> 多合一
-l ./命令/求共同 -> 多合一
-l ./命令/洗牌 -> 多合一
-l ./命令/流编辑 -> 多合一
-l ./命令/测试 -> 多合一
-l ./命令/消息开关 -> 多合一
-l ./命令/清屏 -> 多合一
-l ./命令/状态 -> 多合一
-l ./命令/环回设备 -> 多合一
-l ./命令/环境 -> 多合一
-l ./命令/环境目录 -> 多合一
-l ./命令/环境身份 -> 多合一
-l ./命令/生成UUID -> 多合一
-l ./命令/用户 -> 多合一
-l ./命令/电源事件守护 -> 多合一
-l ./命令/登录 -> 多合一
-l ./命令/登录名 -> 多合一
-l ./命令/登录终端 -> 多合一
-l ./命令/登录记录 -> 多合一
-l ./命令/监视 -> 多合一
-l ./命令/目录用量 -> 多合一
-l ./命令/看终端 -> 多合一
-l ./命令/看门狗 -> 多合一
-l ./命令/真 -> 多合一
-l ./命令/真实路径 -> 多合一
-l ./命令/睡眠 -> 多合一
-l ./命令/码表 -> 多合一
-l ./命令/硬件时钟 -> 多合一
-l ./命令/硬盘参数 -> 多合一
-l ./命令/硬链接 -> 多合一
-l ./命令/磁带 -> 多合一
-l ./命令/磁盘用量 -> 多合一
-l ./命令/禁登录 -> 多合一
-l ./命令/离命名空间 -> 多合一
-l ./命令/租约表 -> 多合一
-l ./命令/移动 -> 多合一
-l ./命令/简单文件传输 -> 多合一
-l ./命令/简单文件服务 -> 多合一
-l ./命令/简单校验 -> 多合一
-l ./命令/简壳 -> 多合一
-l ./命令/管道进度 -> 多合一
-l ./命令/系统信息 -> 多合一
-l ./命令/系统日志 -> 多合一
-l ./命令/系统监视 -> 多合一
-l ./命令/终止 -> 多合一
-l ./命令/终止进程 -> 多合一
-l ./命令/终端名 -> 多合一
-l ./命令/终端尺寸 -> 多合一
-l ./命令/终端设置 -> 多合一
-l ./命令/绑处理器 -> 多合一
-l ./命令/编码uu -> 多合一
-l ./命令/编辑器 -> 多合一
-l ./命令/网卡停 -> 多合一
-l ./命令/网卡启 -> 多合一
-l ./命令/网卡绑定 -> 多合一
-l ./命令/网卡配置 -> 多合一
-l ./命令/网服务守护 -> 多合一
-l ./命令/网桥控制 -> 多合一
-l ./命令/网线守护 -> 多合一
-l ./命令/网络 -> 多合一
-l ./命令/网络唤醒 -> 多合一
-l ./命令/网络块客户端 -> 多合一
-l ./命令/网络时间 -> 多合一
-l ./命令/网络状态 -> 多合一
-l ./命令/网络连接 -> 多合一
-l ./命令/网页服务 -> 多合一
-l ./命令/自动阵列 -> 多合一
-l ./命令/虚拟内存统计 -> 多合一
-l ./命令/虚拟网卡 -> 多合一
-l ./命令/蜂鸣 -> 多合一
-l ./命令/行编辑 -> 多合一
-l ./命令/表达式 -> 多合一
-l ./命令/规则管理 -> 多合一
-l ./命令/解压bz2 -> 多合一
-l ./命令/解压gz -> 多合一
-l ./命令/解压lzma -> 多合一
-l ./命令/解压lzop -> 多合一
-l ./命令/解压xz -> 多合一
-l ./命令/解压zip -> 多合一
-l ./命令/解析选项 -> 多合一
-l ./命令/解码uu -> 多合一
-l ./命令/计数 -> 多合一
-l ./命令/计时 -> 多合一
-l ./命令/计算器 -> 多合一
-l ./命令/设I2C -> 多合一
-l ./命令/设串口 -> 多合一
-l ./命令/设会话 -> 多合一
-l ./命令/设备事件 -> 多合一
-l ./命令/设备管理 -> 多合一
-l ./命令/设字体 -> 多合一
-l ./命令/设属性 -> 多合一
-l ./命令/设控制台 -> 多合一
-l ./命令/设日志台 -> 多合一
-l ./命令/设权限 -> 多合一
-l ./命令/设架构 -> 多合一
-l ./命令/设身份 -> 多合一
-l ./命令/设键码 -> 多合一
-l ./命令/读I2C -> 多合一
-l ./命令/读NAND -> 多合一
-l ./命令/读日志 -> 多合一
-l ./命令/读链接 -> 多合一
-l ./命令/谁在线 -> 多合一
-l ./命令/调UBI卷 -> 多合一
-l ./命令/调优先级 -> 多合一
-l ./命令/调整大小 -> 多合一
-l ./命令/调调度 -> 多合一
-l ./命令/资源监视 -> 多合一
-l ./命令/路由 -> 多合一
-l ./命令/路由管理 -> 多合一
-l ./命令/路由跟踪 -> 多合一
-l ./命令/路由跟踪6 -> 多合一
-l ./命令/身份 -> 多合一
-l ./命令/转dos -> 多合一
-l ./命令/转unix -> 多合一
-l ./命令/转移根 -> 多合一
-l ./命令/软限制 -> 多合一
-l ./命令/轻壳 -> 多合一
-l ./命令/输入输出统计 -> 多合一
-l ./命令/输入输出调度 -> 多合一
-l ./命令/运行初始化 -> 多合一
-l ./命令/运行时间 -> 多合一
-l ./命令/运行级别 -> 多合一
-l ./命令/进程 -> 多合一
-l ./命令/进程内存 -> 多合一
-l ./命令/进程号 -> 多合一
-l ./命令/进程扫描 -> 多合一
-l ./命令/进程树 -> 多合一
-l ./命令/进程目录 -> 多合一
-l ./命令/进程间 -> 多合一
-l ./命令/远程登录 -> 多合一
-l ./命令/远程登录服务 -> 多合一
-l ./命令/连通测试 -> 多合一
-l ./命令/连通测试6 -> 多合一
-l ./命令/逆波兰计算 -> 多合一
-l ./命令/造邮件 -> 多合一
-l ./命令/邮递 -> 多合一
-l ./命令/邻居表 -> 多合一
-l ./命令/释放内存盘 -> 多合一
-l ./命令/释放终端 -> 多合一
-l ./命令/重启 -> 多合一
-l ./命令/重复是 -> 多合一
-l ./命令/重置终端 -> 多合一
-l ./命令/链接 -> 多合一
-l ./命令/链路管理 -> 多合一
-l ./命令/锁终端 -> 多合一
-l ./命令/键盘模式 -> 多合一
-l ./命令/限时 -> 多合一
-l ./命令/隧道管理 -> 多合一
-l ./命令/隧道网卡 -> 多合一
-l ./命令/零配置地址 -> 多合一
-l ./命令/预分配 -> 多合一
-l ./命令/预读 -> 多合一
 l ./资源/lib/libc.a -> ../../库/libc.a
 l ./资源/lib/libcrypt.a -> ../../库/libcrypt.a
 l ./资源/lib/libdl.a -> ../../库/libdl.a
