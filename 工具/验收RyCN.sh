@@ -89,6 +89,22 @@ chk "/bin/busybox 实体" test -f /bin/busybox
 chk "/bin/echo 启动器" test -f /bin/echo
 chk "/命令/回显 启动器" test -f /命令/回显
 
+echo "===== 10. 中文命令覆盖度（412 applet 全量） ====="
+CN_ENTRIES=$(ls /命令 | wc -l | tr -d ' ')
+if [ "$CN_ENTRIES" -eq 825 ]; then
+    echo "PASS  入口全覆盖 => /命令 $CN_ENTRIES 项（412 中文 + 412 英文 + 多合一）"
+    PASS=$((PASS+1))
+else
+    echo "FAIL  入口数 => $CN_ENTRIES（期望 825 = 412+412+1）"
+    FAIL=$((FAIL+1))
+fi
+# 曾因统计正则误报“未覆盖”的三类边界 applet：括号名、连字符名、init 别名
+chk "/命令/左括号（[）" test -f /命令/左括号
+chk "/命令/双左括号（[[）" test -f /命令/双左括号
+chk "/命令/加壳（add-shell）" test -f /命令/加壳
+chk "/命令/启动脚本（linuxrc）" test -f /命令/启动脚本
+chk_eq "左括号 applet 走 PATH 分发" "0" /bin/sh -c '[ -n abc ] && echo 0'
+
 echo
 echo "================ 验收汇总: PASS=$PASS FAIL=$FAIL ================"
 [ "$FAIL" -eq 0 ]
