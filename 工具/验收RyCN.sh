@@ -1,5 +1,8 @@
 #!/bin/sh
 # RyCN 最终验收脚本（在 wsl -d RyCN 内运行）
+# WSL 会把调用方 Windows 工作目录映射进发行版（如 /mnt/c/...），
+# 导致 pwd 等用例随调用位置漂移；验收统一从根目录开始。
+cd / || exit 2
 PASS=0; FAIL=0
 chk() {
     name="$1"; shift
